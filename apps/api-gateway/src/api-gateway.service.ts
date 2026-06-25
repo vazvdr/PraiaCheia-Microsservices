@@ -1,0 +1,97 @@
+import { Injectable } from '@nestjs/common';
+import { HttpService } from '@nestjs/axios';
+import { firstValueFrom } from 'rxjs';
+
+
+@Injectable()
+export class ApiGatewayService {
+
+  constructor(private readonly http: HttpService) {}
+  private getHeaders() {
+    return {
+      headers: {
+        'x-internal-key':
+          process.env.INTERNAL_API_KEY,
+      },
+    };
+  }
+
+  async cadastrarUsuario(body: any) {
+    const response =
+      await firstValueFrom(
+        this.http.post(
+          `${process.env.USER_SERVICE_URL}/usuarios/cadastro`,
+          body,
+          this.getHeaders(),
+        ),
+      );
+    return response.data;
+  }
+
+  async login(body: any) {
+    const response =
+      await firstValueFrom(
+        this.http.post(
+          `${process.env.USER_SERVICE_URL}/usuarios/login`,
+          body,
+          this.getHeaders(),
+        ),
+      );
+    return response.data;
+  }
+
+  async buscarPerfil(userId: string) {
+    const response =
+      await firstValueFrom(
+        this.http.get(
+          `${process.env.USER_SERVICE_URL}/usuarios/perfil`,
+          {
+            headers: {
+              'x-internal-key':
+                process.env.INTERNAL_API_KEY,
+              'x-user-id':
+                userId,
+            },
+          },
+        ),
+      );
+    return response.data;
+  }
+
+  async editarPerfil(id: string, body: any) {
+    const response =
+      await firstValueFrom(
+        this.http.put(
+          `${process.env.USER_SERVICE_URL}/usuarios/editar`,
+          body,
+          {
+            headers: {
+              'x-internal-key':
+                process.env.INTERNAL_API_KEY,
+              'x-user-id':
+                id,
+            },
+          },
+        ),
+      );
+    return response.data;
+  }
+
+  async deletarConta(id: string, body: any) {
+    const response =
+      await firstValueFrom(
+        this.http.delete(
+          `${process.env.USER_SERVICE_URL}/usuarios/deletar`,
+          {
+            headers: {
+              'x-internal-key':
+                process.env.INTERNAL_API_KEY,
+              'x-user-id': id,
+            },
+            data: body,
+          },
+        ),
+      );
+    return response.data;
+  }
+}
