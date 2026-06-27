@@ -13,11 +13,16 @@ import { LoginUsuarioUseCase } from './users/usecases/login-usuario.usecase';
 import { EditarUsuarioUseCase } from './users/usecases/editar-usuario.usecase';
 import { BuscarPerfilUseCase } from './users/usecases/buscar-perfil.usecase';
 import { DeletarUsuarioUseCase } from './users/usecases/deletar-usuario.usecase';
+import { RecuperarSenhaUseCase } from './users/usecases/recuperar-senha.usecase';
+import { RedefinirSenhaUseCase } from './users/usecases/redefinir-senha.usecase';
+import { RabbitMQModule } from './rabbitmq/rabbitmq.module';
+import { UsuarioRefreshUseCase } from './users/usecases/usuario-refresh.usecase';
 
 @Module({
   imports: [
     ConfigModule,
     PrismaModule,
+    RabbitMQModule,
     JwtModule.registerAsync({
       imports: [ConfigModule],
       inject: [ConfigService],
@@ -31,15 +36,18 @@ import { DeletarUsuarioUseCase } from './users/usecases/deletar-usuario.usecase'
     }),
   ],
   controllers: [UserServiceController],
-  providers: [ 
-    UserServiceService, 
+  providers: [
+    UserServiceService,
     CadastrarUsuarioUseCase,
     LoginUsuarioUseCase,
+    UsuarioRefreshUseCase,
     BuscarPerfilUseCase,
     EditarUsuarioUseCase,
-    DeletarUsuarioUseCase, 
-    UserRepository, 
-    UserSecurity, 
+    DeletarUsuarioUseCase,
+    RecuperarSenhaUseCase,
+    RedefinirSenhaUseCase,
+    UserRepository,
+    UserSecurity,
     UserMapper],
 })
 

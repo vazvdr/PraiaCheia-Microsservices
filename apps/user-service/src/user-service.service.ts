@@ -8,6 +8,12 @@ import { LoginUsuarioUseCase } from './users/usecases/login-usuario.usecase';
 import { BuscarPerfilUseCase } from './users/usecases/buscar-perfil.usecase';
 import { EditarUsuarioUseCase } from './users/usecases/editar-usuario.usecase';
 import { DeletarUsuarioUseCase } from './users/usecases/deletar-usuario.usecase';
+import { RedefinirSenhaDto } from './dto/redefinir-senha.dto';
+import { RecuperarSenhaDto } from './dto/recuperar-senha.dto';
+import { RecuperarSenhaUseCase } from './users/usecases/recuperar-senha.usecase';
+import { RedefinirSenhaUseCase } from './users/usecases/redefinir-senha.usecase';
+import { UsuarioRefreshUseCase } from './users/usecases/usuario-refresh.usecase';
+import { RefreshTokenDto } from './dto/refresh-token.dto';
 
 @Injectable()
 export class UserServiceService {
@@ -21,7 +27,13 @@ export class UserServiceService {
     private readonly editarUsuarioUseCase:
       EditarUsuarioUseCase,
     private readonly deletarUsuarioUseCase:
-      DeletarUsuarioUseCase
+      DeletarUsuarioUseCase,
+    private readonly recuperarSenhaUseCase:
+      RecuperarSenhaUseCase,
+    private readonly redefinirSenhaUseCase:
+      RedefinirSenhaUseCase,
+    private readonly usuarioRefreshUseCase:
+      UsuarioRefreshUseCase
   ) { }
 
   cadastrar(dto: CadastrarUsuarioDto) {
@@ -29,6 +41,9 @@ export class UserServiceService {
   }
   login(dto: LoginUsuarioDto, ip: string) {
     return this.loginUsuarioUseCase.login(dto, ip)
+  }
+  refresh(dto: RefreshTokenDto) {
+    return this.usuarioRefreshUseCase.refresh(dto);
   }
   buscarPerfil(userId: string) {
     return this.buscarPerfilUseCase.buscar(userId);
@@ -39,4 +54,11 @@ export class UserServiceService {
   deletarConta(id: string, dto: DeletarContaDto) {
     return this.deletarUsuarioUseCase.deletar(id, dto);
   }
+  recuperarSenha(dto: RecuperarSenhaDto) {
+    return this.recuperarSenhaUseCase.recuperar(dto);
+  }
+  redefinirSenha(token: string, dto: RedefinirSenhaDto) {
+    return this.redefinirSenhaUseCase.redefinir(token, dto);
+  }
+
 }
