@@ -34,6 +34,15 @@
         "tsConfigPath": "libs/common/tsconfig.lib.json"
       }
     },
+    "email-service": {
+      "type": "application",
+      "root": "apps/email-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/email-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/email-service/tsconfig.app.json"
+      }
+    },
     "location-service": {
       "type": "application",
       "root": "apps/location-service",
