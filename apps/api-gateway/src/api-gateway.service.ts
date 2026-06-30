@@ -131,4 +131,13 @@ export class ApiGatewayService {
     return response.data;
   }
 
+  async listarPraias() {
+    const response = await firstValueFrom(
+      this.http.get(
+        `${process.env.BEACH_SERVICE_URL}/praias`,
+        this.getHeaders(),
+      ),
+    );
+    return response.data;
+  }
 }

@@ -1,0 +1,549 @@
+[
+  {
+    "nome": "Copacabana — Posto 1",
+    "tipo": "beach",
+    "centro": { "lat": -22.9643, "lon": -43.1664 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "90 metros",
+    "extensao": "0.7 km",
+    "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla; presença frequente de flanelinhas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre."
+  },
+  {
+    "nome": "Copacabana — Posto 2",
+    "tipo": "beach",
+    "centro": { "lat": -22.9664, "lon": -43.1744 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "95 metros",
+    "extensao": "0.8 km",
+    "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados no bairro. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre."
+  },
+  {
+    "nome": "Copacabana — Posto 3",
+    "tipo": "beach",
+    "centro": { "lat": -22.9690, "lon": -43.1800 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "100 metros",
+    "extensao": "0.8 km",
+    "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla, com opções variadas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre."
+  },
+  {
+    "nome": "Copacabana — Posto 4",
+    "tipo": "beach",
+    "centro": { "lat": -22.9730, "lon": -43.1870 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "110 metros",
+    "extensao": "0.9 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: ótima oferta de quiosques e restaurantes, incluindo opções mais turísticas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre."
+  },
+  {
+    "nome": "Copacabana — Posto 5",
+    "tipo": "beach",
+    "centro": { "lat": -22.9757, "lon": -43.1912 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "115 metros",
+    "extensao": "0.9 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes variados na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre."
+  },
+  {
+    "nome": "Copacabana — Posto 6",
+    "tipo": "beach",
+    "centro": { "lat": -22.9864, "lon": -43.1894 },
+    "bairro": "Copacabana",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "120 metros",
+    "extensao": "0.8 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, podendo ficar mais agitado em dias de vento; bom para banho com atenção. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados próximos ao Forte. Gastronomia: boa oferta de quiosques e restaurantes, incluindo opções tradicionais da região. Esportes: destaque para escolas de surf, área de pesca, ciclovia, corrida, caminhada e atividades esportivas ao ar livre."
+  },
+
+  {
+    "nome": "Barra da Tijuca — Posto 1",
+    "tipo": "beach",
+    "centro": { "lat": -23.0141667, "lon": -43.2977778 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "120 metros",
+    "extensao": "2.0 km",
+    "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados. Mar: moderado a agitado; ondas constantes, bom para surf e bodyboard. Estacionamento: vagas razoáveis na orla, mas com presença frequente de flanelinhas; algumas opções privadas próximas. Gastronomia: quiosques espaçados e alguns restaurantes próximos ao início da Barra. Esportes: forte presença de surfistas; ciclovia, corrida, caminhada e áreas de exercícios."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 2 (Praia do Pepê)",
+    "tipo": "beach",
+    "centro": { "lat": -23.014, "lon": -43.3141 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "140 metros",
+    "extensao": "2.2 km",
+    "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana. Mar: moderado; bom para banho, podendo ficar mais agitado em dias de vento. Estacionamento: vagas limitadas nos trechos mais movimentados; presença de flanelinhas; estacionamentos privados nas ruas internas. Gastronomia: quiosques padronizados e boa oferta de restaurantes ao redor. Esportes: ciclovia, corrida, caminhada, vôlei e futevôlei."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 3",
+    "tipo": "beach",
+    "centro": { "lat": -23.0128, "lon": -43.3183 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "130 metros",
+    "extensao": "2.0 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana. Mar: moderado; alterna entre períodos calmos e ondas mais fortes. Estacionamento: poucas vagas na orla (flanelinhas frequentes); opções privadas nos condomínios e centros comerciais próximos. Gastronomia: quiosques variados e restaurantes próximos ao Jardim Oceânico. Esportes: forte prática de futevôlei, vôlei, corrida, caminhada e ciclismo."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 4",
+    "tipo": "beach",
+    "centro": { "lat": -23.015, "lon": -43.32 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "150 metros",
+    "extensao": "2.2 km",
+    "informacoes": "Lotação: moderada durante a semana e alta nos fins de semana; trecho bem procurado. Mar: moderado a agitado; bom para banho com atenção à correnteza. Estacionamento: vagas escassas na orla; presença de flanelinhas; estacionamentos privados próximos aos condomínios. Gastronomia: quiosques populares e variedade de bares e restaurantes na região. Esportes: área forte de futevôlei, vôlei, corrida e musculação ao ar livre."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 5",
+    "tipo": "beach",
+    "centro": { "lat": -23.0165, "lon": -43.325 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "140 metros",
+    "extensao": "2.0 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana, especialmente no verão. Mar: moderado; condições boas para banho, com ondas frequentes. Estacionamento: vagas limitadas na orla (flanelinhas frequentes); boas opções de estacionamentos privados nas proximidades. Gastronomia: quiosques bem distribuídos e restaurantes variados na avenida principal. Esportes: ciclovia, calçadão, futevôlei, vôlei, corrida e academias ao ar livre."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 6",
+    "tipo": "beach",
+    "centro": { "lat": -23.0104, "lon": -43.3442 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "largura": "125 metros",
+    "extensao": "2.0 km",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana; área tradicional e movimentada. Mar: moderado a agitado; ondas consistentes, atraindo surfistas. Estacionamento: difícil na orla (flanelinhas frequentes); estacionamentos privados nos condomínios e centros comerciais próximos. Gastronomia: forte concentração de quiosques e bares tradicionais da Barra. Esportes: surfe, futevôlei, vôlei, corrida, caminhada e ciclismo."
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 7",
+    "tipo": "beach",
+    "centro": { "lat": -23.0200000, "lon": -43.3340000 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve a moderada em dias de semana e alta nos finais de semana, porém mais tranquilo que os postos centrais. Mar: moderado, podendo ficar agitado; atenção a correntezas. Estacionamento: vagas mais fáceis que nos postos anteriores, mas ainda com flanelinhas; algumas opções privadas. Gastronomia: quiosques no estilo praia da Barra e restaurantes próximos. Esportes: surf, corrida, caminhada, futevôlei e ciclismo.",
+    "largura": "80 metros",
+    "extensao": "1.3 km"
+  },
+  {
+    "nome": "Barra da Tijuca — Posto 8",
+    "tipo": "beach",
+    "centro": { "lat": -23.0110000, "lon": -43.3345000 },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana; trecho mais amplo e menos concentrado. Mar: moderado a agitado; ondas fortes em dias de vento. Estacionamento: boa oferta de vagas na orla, com presença de flanelinhas; algumas opções privadas próximas. Gastronomia: quiosques espaçados e restaurantes ao longo da avenida. Esportes: surf, corrida, caminhada e ciclismo.",
+    "largura": "90 metros",
+    "extensao": "1.5 km"
+  },
+  {
+    "nome": "Praia de Ipanema — Posto 7",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9873,
+      "lon": -43.2051
+    },
+    "bairro": "Ipanema",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado; pode ficar agitado dependendo da maré e do vento. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: ótima estrutura — ciclovia, caminhada, corrida, futevôlei e áreas de treino ao ar livre.",
+    "largura": "70 metros",
+    "extensao": "0.8 km"
+  },
+  {
+    "nome": "Praia de Ipanema — Posto 8",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9873,
+      "lon": -43.2051
+    },
+    "bairro": "Ipanema",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a forte; atenção em dias de ressaca. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas próximas. Gastronomia: boa oferta de quiosques e restaurantes, incluindo opções populares e turísticas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e áreas para exercícios.",
+    "largura": "75 metros",
+    "extensao": "0.9 km"
+  },
+  {
+    "nome": "Praia de Ipanema — Posto 9",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9867,
+      "lon": -43.2041
+    },
+    "bairro": "Ipanema",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a forte; pode ficar bem agitado em dias de vento e maré alta. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e áreas de exercícios ao ar livre.",
+    "largura": "70 metros",
+    "extensao": "1.0 km"
+  },
+  {
+    "nome": "Praia de Ipanema — Posto 10",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9873,
+      "lon": -43.2051
+    },
+    "bairro": "Ipanema",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; águas mais serenas e estáveis. Estacionamento: vagas muito limitadas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas adjacentes. Gastronomia: bom número de quiosques e restaurantes sofisticados nas redondezas. Esportes: estrutura ampla — ciclovia, corrida, caminhada, futevôlei e espaços para exercícios ao ar livre.",
+    "largura": "65 metros",
+    "extensao": "1.1 km"
+  },
+  {
+    "nome": "Praia do Leme",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9644775,
+      "lon": -43.1687573
+    },
+    "bairro": "Leme",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve durante a semana e alta nos finais de semana e feriados. Mar: geralmente calmo a moderado; bom para banho e esportes leves. Estacionamento: poucas vagas na orla, com presença de flanelinhas e privadas nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura sólida — ciclovia, área para caminhada, vôlei, futevôlei e musculação ao ar livre.",
+    "largura": "40 metros",
+    "extensao": "1.0 km"
+  },
+  {
+    "nome": "Praia da Urca",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9479415,
+      "lon": -43.1632632
+    },
+    "bairro": "Urca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve durante a semana e moderada nos finais de semana e feriados. Mar: muito calmo — praticamente sem ondas. Estacionamento: muito limitado na orla e ruas internas. Gastronomia: oferta pequena, porém com opções tradicionais da região. Esportes: área reduzida — com caminhadas curtas na orla e prática de esportes leves.",
+    "largura": "25 metros",
+    "extensao": "0.4 km"
+  },
+  {
+    "nome": "Praia Vermelha",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9552293,
+      "lon": -43.1645264
+    },
+    "bairro": "Urca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana e feriados. Mar: calmo a moderado; podendo ficar mais agitado com vento sul. Estacionamento: bastante limitado nos arredores da Praça General Tibúrcio, com presença frequente de flanelinhas. Gastronomia: pouca oferta, porém com opções tradicionais. Esportes: destaque para trilhas (Pão de Açúcar/Pista Cláudio Coutinho) e caminhada na ciclovia à beira-mar.",
+    "largura": "35 metros",
+    "extensao": "0.5 km"
+  },
+  {
+    "nome": "Leblon — Posto 11",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9868,
+      "lon": -43.2187
+    },
+    "bairro": "Leblon",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, geralmente bom para banho, com algumas áreas mais agitadas dependendo da maré. Estacionamento: poucas vagas na orla e ruas internas (presença frequente de flanelinhas) alguns estacionamentos privados nas ruas internas. Gastronomia: quiosques bem distribuídos e restaurantes próximos à orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei, vôlei e áreas de exercícios.",
+    "largura": "60 metros",
+    "extensao": "1.2 km"
+  },  
+  {
+    "nome": "Leblon — Posto 12",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9868,
+      "lon": -43.2202
+    },
+    "bairro": "Leblon",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, com trechos mais agitados; costuma ser bom para banho, mas varia conforme a maré. Estacionamento: poucas vagas na orla, presença frequente de flanelinhas; opções de estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e proximidade com restaurantes do Leblon. Esportes: ciclovia, caminhada, corrida, futevôlei, vôlei e áreas de exercícios ao ar livre.",
+    "largura": "70 metros",
+    "extensao": "1.3 km"
+  },
+  {
+    "nome": "Praia da Reserva",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.0173638,
+      "lon": -43.4111276
+    },
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados; mesmo cheia, mantém sensação de tranquilidade por ser ampla e pouco urbanizada. Mar: moderado a agitado; ondas constantes, muito procurada por surfistas; atenção às correntezas. Estacionamento: boa oferta de vagas ao longo da orla, mas com presença frequente de flanelinhas; sem muitas opções privadas. Gastronomia: quiosques bem distribuídos no estilo ecológico da região; poucos restaurantes fora da orla. Esportes: surfe, stand up paddle, corrida, caminhada; forte cultura de esportes ao ar livre pela área preservada.",
+    "largura": "80 metros",
+    "extensao": "8.0 km"
+  },
+  {
+    "nome": "Praia de São Conrado",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.0000,
+      "lon": -43.26111
+    },
+    "bairro": "São Conrado",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados. Mar: geralmente agitado, com ondas fortes e correnteza. Estacionamento: vagas públicas na orla, presença de flanelinhas em alguns pontos; algumas opções de estacionamento privado próximas ao metrô. Gastronomia: quiosques distribuídos pela orla e restaurantes próximos ao comércio do bairro. Esportes: destaque para o surfe, voo livre (pista de pouso da Pedra Bonita), corrida, caminhada e ciclovia.",
+    "largura": "60 metros",
+    "extensao": "1.6 km"
+  },
+  {
+    "nome": "Praia do Recreio dos Bandeirantes",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.0282383,
+      "lon": -43.4589567
+    },
+    "bairro": "Recreio dos Bandeirantes",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a agitado; boas ondas, muito procurado por surfistas, mas com trechos adequados para banho. Estacionamento: vagas moderadas na orla, com presença comum de flanelinhas; algumas opções de estacionamentos privados nas ruas internas. Gastronomia: ótima oferta de quiosques modernos e restaurantes próximos à orla, especialmente no início do bairro. Esportes: surfe, bodyboard, corrida, caminhada, futevôlei, vôlei e ciclovia extensa.",
+    "largura": "60 metros",
+    "extensao": "2.5 km"
+  },
+  {
+    "nome": "Praia da Macumba",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.03395,
+      "lon": -43.48751
+    },
+    "bairro": "Recreio dos Bandeirantes",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a agitado; ondas constantes e longas, muito procuradas por surfistas e longboarders. Estacionamento: vagas razoáveis na orla, mas com presença frequente de flanelinhas; poucas opções privadas próximas. Gastronomia: boa oferta de quiosques tradicionais na orla; alguns restaurantes e bares nas ruas internas. Esportes: surfe (principal destaque), longboard, caminhada, corrida e futevôlei.",
+    "largura": "55 metros",
+    "extensao": "1.1 km"
+  },
+  {
+    "nome": "Praia do Pontal",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.03022,
+      "lon": -43.47497
+    },
+    "bairro": "Recreio dos Bandeirantes",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente na área próxima ao mirante. Mar: moderado a agitado; boas ondas para surfe e bodyboard; correntezas mais fortes em alguns trechos. Estacionamento: poucas vagas na orla e presença frequente de flanelinhas; opções muito limitadas de estacionamentos privados. Gastronomia: quiosques distribuídos ao longo da praia; restaurantes ficam mais concentrados nas ruas internas do Recreio. Esportes: surfe, bodyboard, caminhada, corrida e futevôlei; vista privilegiada do Pontal Tim Maia e do pôr do sol.",
+    "largura": "50 metros",
+    "extensao": "1.5 km"
+  },
+  {
+    "nome": "Prainha",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.04117,
+      "lon": -43.50573
+    },
+    "bairro": "Grumari",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados (capacidade limitada e acesso controlado). Mar: agitado, com ondas fortes e constantes; referência para o surfe no Rio. Estacionamento: vagas muito limitadas no estacionamento oficial; presença de flanelinhas nos acostamentos próximos; sem opções privadas. Gastronomia: poucos quiosques e apenas um restaurante próximo; área mais preservada e com pouca estrutura comercial. Esportes: surfe como principal atividade; trilhas e caminhadas nas áreas de preservação.",
+    "largura": "45 metros",
+    "extensao": "0.7 km"
+  },
+  {
+    "nome": "Praia de Grumari",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.0501728,
+      "lon": -43.5254012
+    },
+    "bairro": "Grumari",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana e feriados (principalmente na alta temporada). Mar: moderado a agitado, bom para surfe e bodyboard; alguns trechos adequados para banho. Estacionamento: vagas limitadas ao longo da estrada; presença frequente de flanelinhas; sem estacionamentos privados. Gastronomia: alguns quiosques tradicionais e poucos restaurantes na região; área majoritariamente natural e preservada. Esportes: surfe, bodyboard, caminhada, corrida e atividades ao ar livre em ambiente de preservação.",
+    "largura": "60 metros",
+    "extensao": "2.8 km"
+  },
+  {
+    "nome": "Praia de Piratininga",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9546956,
+      "lon": -43.0860045
+    },
+    "bairro": "Piratininga",
+    "cidade": "Niterói",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: variado — trechos com ondas fortes e correnteza, mas áreas mais calmas próximas ao canto da praia. Estacionamento: boa oferta ao longo da orla, porém com presença frequente de flanelinhas; poucas opções privadas. Gastronomia: quiosques distribuídos pela praia e restaurantes próximos ao bairro. Esportes: surfe, bodyboard, caminhada, corrida, futevôlei e pesca no canto do Costão.",
+    "largura": "70 metros",
+    "extensao": "2.2 km"
+  },
+  {
+    "nome": "Praia de Camboinhas",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9630775,
+      "lon": -43.0581322
+    },
+    "bairro": "Camboinhas",
+    "cidade": "Niterói",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve a moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; excelente para banho e famílias, com ondas mais fortes apenas em dias de vento. Estacionamento: vagas limitadas próximas às entradas principais; presença de flanelinhas; poucas opções de estacionamento privado. Gastronomia: boa oferta de quiosques estruturados e restaurantes renomados próximos. Esportes: caminhada, corrida, stand up paddle e futevôlei; praia voltada ao lazer tranquilo.",
+    "largura": "80 metros",
+    "extensao": "2.2 km"
+  },
+  {
+    "nome": "Praia de Itacoatiara",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9748651,
+      "lon": -43.0343922
+    },
+    "bairro": "Itacoatiara",
+    "cidade": "Niterói",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: leve em dias de semana e muito alta nos finais de semana e feriados (uma das mais disputadas de Niterói). Mar: agitado, com ondas fortes e correntezas — referência para o surfe e bodyboard. Estacionamento: vagas limitadas dentro do bairro (acesso controlado); presença de flanelinhas; poucas opções privadas. Gastronomia: poucos quiosques e restaurantes no bairro, com foco em opções locais. Esportes: surfe, bodyboard, trilha do Costão e do Alto Mourão, caminhada e corrida.",
+    "largura": "90 metros",
+    "extensao": "1.2 km"
+  },
+  {
+    "nome": "Praia de Itaipu",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9707046,
+      "lon": -43.0465662
+    },
+    "bairro": "Itaipu",
+    "cidade": "Niterói",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: muito calmo — uma das praias mais tranquilas de Niterói, ideal para famílias e crianças. Estacionamento: vagas espalhadas pelo acesso principal; presença frequente de flanelinhas; algumas opções privadas próximas. Gastronomia: forte polo gastronômico com quiosques e restaurantes de frutos do mar na orla. Esportes: stand up paddle, caiaque, caminhada e pesca artesanal.",
+    "largura": "60 metros",
+    "extensao": "1.5 km"
+  },
+  {
+    "nome": "Praia de Itaúna",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9359752,
+      "lon": -42.4406465
+    },
+    "bairro": "Vilatur",
+    "cidade": "Saquarema",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados (muito movimentada em dias de campeonato). Mar: agitado, com ondas fortes e longas — referência internacional para o surfe; não é a melhor praia para banho em toda a extensão. Estacionamento: vagas moderadas próximas aos acessos; presença frequente de flanelinhas; poucas opções de estacionamentos privados. Gastronomia: quiosques tradicionais ao longo da praia e bons restaurantes nas ruas próximas. Esportes: surfe (principal polo do Brasil), bodyboard, caminhada, corrida e prática de esportes ao ar livre.",
+    "largura": "70 metros",
+    "extensao": "2.4 km"
+  },
+  {
+    "nome": "Praia de Costazul",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.5066282,
+      "lon": -41.9038016
+    },
+    "bairro": "Terra Firme",
+    "cidade": "Rio das Ostras",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente no canto onde fica o mirante. Mar: moderado a agitado, com ondas fortes em alguns trechos; bom para surfe e bodyboard, mas com áreas adequadas para banho. Estacionamento: vagas moderadas ao longo da orla; presença frequente de flanelinhas; poucas opções privadas. Gastronomia: ótima oferta de quiosques, bares e restaurantes na orla — um dos pontos mais estruturados da cidade. Esportes: surfe, caminhada, corrida, ciclismo e prática de esportes ao ar livre no calçadão.",
+    "largura": "85 metros",
+    "extensao": "2.5 km"
+  },
+  {
+    "nome": "Praia do Centro",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.5279445,
+      "lon": -41.9442201
+    },
+    "bairro": "Bosque Beira Rio",
+    "cidade": "Rio das Ostras",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho e adequado para famílias. Estacionamento: vagas limitadas nas ruas próximas; presença de flanelinhas; algumas opções privadas no centro da cidade. Gastronomia: muitos quiosques e restaurantes, com variedade de culinária local; região movimentada e com boa estrutura. Esportes: caminhada, corrida, atividades ao ar livre e esportes de areia.",
+    "largura": "40 metros",
+    "extensao": "1.0 km"
+  },
+  {
+    "nome": "Praia do Forte",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.8865853,
+      "lon": -42.0151489
+    },
+    "bairro": "Centro",
+    "cidade": "Cabo Frio",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados (uma das praias mais movimentadas da Região dos Lagos). Mar: calmo a moderado; águas muito claras e frias, excelente para banho; algumas áreas com correnteza próxima ao canto do Forte. Estacionamento: vagas limitadas na orla e ruas internas; presença frequente de flanelinhas; algumas opções de estacionamentos privados no centro. Gastronomia: forte oferta de quiosques modernos, bares e restaurantes ao longo da orla e no Boulevard Canal. Esportes: caminhada, corrida, futevôlei, vôlei, stand up paddle e prática de esportes ao ar livre no calçadão.",
+    "largura": "90 metros",
+    "extensao": "7.5 km"
+  },
+  {
+    "nome": "Praia Grande",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9705226,
+      "lon": -42.0366306
+    },
+    "bairro": "Arraial do Cabo",
+    "cidade": "Arraial do Cabo",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: agitado, com ondas fortes e água muito fria; mais indicada para surfistas em alguns trechos, mas com áreas boas para banho. Estacionamento: vagas limitadas próximas à orla; presença frequente de flanelinhas; algumas opções privadas nas ruas internas. Gastronomia: quiosques estruturados e restaurantes próximos ao calçadão. Esportes: surfe, caminhada, corrida, vôlei e atividades ao ar livre na extensa faixa de areia.",
+    "largura": "80 metros",
+    "extensao": "8.0 km"
+  },
+  {
+    "nome": "Praia do Forno",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9659955,
+      "lon": -42.0144732
+    },
+    "bairro": "Arraial do Cabo",
+    "cidade": "Arraial do Cabo",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados (acesso controlado por trilha ou barco). Mar: calmo, com águas claras e excelente para banho, snorkel e mergulho. Estacionamento: feito antes do acesso — vagas nas proximidades da trilha; presença de flanelinhas; sem opções privadas próximas ao início da trilha. Gastronomia: quiosques estruturados na praia, com boas opções de refeições e petiscos. Esportes: snorkel, mergulho, trilhas e natação.",
+    "largura": "45 metros",
+    "extensao": "0.5 km"
+  },
+  {
+    "nome": "Praia dos Anjos",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9732556,
+      "lon": -42.0199116
+    },
+    "bairro": "Arraial do Cabo",
+    "cidade": "Arraial do Cabo",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente pela movimentação de barcos. Mar: calmo, porém não é a melhor praia para banho devido ao fluxo de embarcações; ideal para passeios e atividades náuticas. Estacionamento: vagas limitadas ao longo da orla e ruas internas; presença frequente de flanelinhas; alguns estacionamentos privados. Gastronomia: grande oferta de restaurantes, bares e quiosques na orla e arredores. Esportes: embarcações turísticas, stand up paddle, caminhada e corrida.",
+    "largura": "30 metros",
+    "extensao": "1.3 km"
+  },
+  {
+    "nome": "Pontal do Atalaia",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.9833,
+      "lon": -42.0149
+    },
+    "bairro": "Arraial do Cabo",
+    "cidade": "Arraial do Cabo",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e muito alta nos finais de semana e feriados (acesso por escadaria, com controle de veículos). Mar: calmo e cristalino; excelente para banho, snorkel e mergulho; uma das águas mais claras da região. Estacionamento: vagas muito limitadas no topo do mirante; presença de flanelinhas; controle de acesso rigoroso na alta temporada. Gastronomia: não possui quiosques na praia; restaurantes ficam no centro de Arraial e nos bairros próximos. Esportes: natação, snorkel, mergulho livre, caminhadas e fotos em mirantes.",
+    "largura": "40 metros",
+    "extensao": "0.5 km"
+  }  
+]

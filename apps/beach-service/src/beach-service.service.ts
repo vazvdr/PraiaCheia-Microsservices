@@ -1,8 +1,16 @@
 import { Injectable } from '@nestjs/common';
+import { ListarPraiasUseCase } from './usecases/listar-praias.usecase';
 
 @Injectable()
 export class BeachServiceService {
-  getHello(): string {
-    return 'Hello World!';
+
+  constructor(
+    private readonly listarPraiasUseCase:
+      ListarPraiasUseCase,
+  ) { }
+
+  listarPraias() {
+    return this.listarPraiasUseCase.listar();
   }
+
 }

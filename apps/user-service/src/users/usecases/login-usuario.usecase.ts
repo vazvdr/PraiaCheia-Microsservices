@@ -31,14 +31,9 @@ export class LoginUsuarioUseCase {
 
         const tentativas =
             this.tentativasLogin.get(ip) || 0;
-        console.log(
-            'Tentativas:',
-            tentativas,
-        );
 
 
         if (tentativas >= 3) {
-            console.log('BLOQUEADO', ip);
             throw new UnauthorizedException(
                 'Muitas tentativas. Tente novamente mais tarde',
             );

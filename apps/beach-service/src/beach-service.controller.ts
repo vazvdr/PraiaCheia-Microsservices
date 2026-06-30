@@ -1,12 +1,17 @@
 import { Controller, Get } from '@nestjs/common';
 import { BeachServiceService } from './beach-service.service';
 
-@Controller()
+@Controller('praias')
 export class BeachServiceController {
-  constructor(private readonly beachServiceService: BeachServiceService) {}
+
+  constructor(
+    private readonly service:
+      BeachServiceService,
+  ) { }
 
   @Get()
-  getHello(): string {
-    return this.beachServiceService.getHello();
+  listarPraias() {
+    return this.service.listarPraias();
   }
+
 }

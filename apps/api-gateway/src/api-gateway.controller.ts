@@ -43,4 +43,8 @@ export class ApiGatewayController {
     const token = authorization.replace('Bearer ', '');
     return this.service.redefinirSenha(token, body);
   }
+  @Get('praias')
+  listarPraias() {
+    return this.service.listarPraias();
+  }
 }
