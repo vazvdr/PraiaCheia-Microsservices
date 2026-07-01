@@ -1,11 +1,11 @@
 import { Injectable } from '@nestjs/common';
-import praias from '../data/praias.json';
+import { PRAIAS } from '@app/common';
 
 @Injectable()
 export class BeachRepository {
 
   listar() {
-    return praias;
+    return PRAIAS;
   }
 
 }
