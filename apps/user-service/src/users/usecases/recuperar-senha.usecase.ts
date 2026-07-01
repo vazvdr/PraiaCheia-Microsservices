@@ -2,7 +2,7 @@ import { Injectable } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
 import { RecuperarSenhaDto } from '../../dto/recuperar-senha.dto';
 import { UserRepository } from '../user.repository';
-import { RabbitMQService } from '../../rabbitmq/rabbitmq.service';
+import { RabbitMQService } from '@app/common';
 
 @Injectable()
 export class RecuperarSenhaUseCase {

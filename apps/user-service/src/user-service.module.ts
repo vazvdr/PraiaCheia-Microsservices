@@ -15,7 +15,7 @@ import { BuscarPerfilUseCase } from './users/usecases/buscar-perfil.usecase';
 import { DeletarUsuarioUseCase } from './users/usecases/deletar-usuario.usecase';
 import { RecuperarSenhaUseCase } from './users/usecases/recuperar-senha.usecase';
 import { RedefinirSenhaUseCase } from './users/usecases/redefinir-senha.usecase';
-import { RabbitMQModule } from './rabbitmq/rabbitmq.module';
+import { RabbitMQModule } from '@app/common';
 import { UsuarioRefreshUseCase } from './users/usecases/usuario-refresh.usecase';
 
 @Module({
