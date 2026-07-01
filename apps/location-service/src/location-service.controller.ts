@@ -1,12 +1,18 @@
-import { Controller, Get } from '@nestjs/common';
-import { LocationServiceService } from './location-service.service';
+import { Body, Controller, Post } from '@nestjs/common';
+import { LocationServiceService } from '../src/location-service.service';
+import { LocalizacaoDto } from './dto/localizacao.dto';
 
-@Controller()
+@Controller('localizacao')
 export class LocationServiceController {
-  constructor(private readonly locationServiceService: LocationServiceService) {}
 
-  @Get()
-  getHello(): string {
-    return this.locationServiceService.getHello();
+  constructor(
+    private readonly service:
+      LocationServiceService,
+  ) { }
+
+  @Post()
+  atualizarLocalizacao(@Body() dto: LocalizacaoDto,) {
+    return this.service.atualizar(dto);
   }
+
 }
