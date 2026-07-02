@@ -8,11 +8,12 @@ import { RedisModule } from './redis/redis.module';
 import { UsuarioEntrouPraiaUseCase } from './usecases/usuario-entrou-praia.usecase';
 import { UsuarioSaiuPraiaUseCase } from './usecases/usuario-saiu-praia.usecase';
 import { PraiaConsumer } from './rabbitmq/praia.consumer';
+import { LotacaoService } from './beaches/lotacao.service';
 
 @Module({
   imports: [RabbitMQModule, RedisModule],
   controllers: [BeachServiceController],
   providers: [BeachServiceService, BeachRepository, ListarPraiasUseCase, UsuarioEntrouPraiaUseCase,
-    UsuarioSaiuPraiaUseCase, PraiaConsumer],
+    UsuarioSaiuPraiaUseCase, PraiaConsumer, LotacaoService],
 })
 export class BeachServiceModule {}
