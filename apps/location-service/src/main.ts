@@ -3,6 +3,6 @@ import { LocationServiceModule } from './location-service.module';
 
 async function bootstrap() {
   const app = await NestFactory.create(LocationServiceModule);
-  await app.listen(process.env.port ?? 3004);
+  await app.listen(process.env.PORT ?? 3004, '0.0.0.0');
 }
 bootstrap();
