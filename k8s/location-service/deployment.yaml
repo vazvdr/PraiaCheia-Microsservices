@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: location-service
+  namespace: praia-cheia
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: location-service
+
+  template:
+    metadata:
+      labels:
+        app: location-service
+
+    spec:
+      containers:
+        - name: location-service
+
+          image: location-service:1.0
+          imagePullPolicy: Never
+
+          ports:
+            - containerPort: 3004
+
+          livenessProbe:
+            httpGet:
+              path: /metrics
+              port: 3004
+            initialDelaySeconds: 15
+            periodSeconds: 10
+
+          readinessProbe:
+            httpGet:
+              path: /metrics
+              port: 3004
+            initialDelaySeconds: 5
+            periodSeconds: 5
+
+          env:
+            - name: REDIS_URL
+              value: redis://redis-location:6379
+
+            - name: RABBITMQ_URL
+              value: amqp://rabbitmq:5672
+
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "128Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "512Mi"

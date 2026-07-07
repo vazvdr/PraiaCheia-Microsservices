@@ -1,0 +1,28 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: location-k6-load-test
+  namespace: praia-cheia
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: location-k6-load-test
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: k6
+          image: grafana/k6:latest
+          command:
+            - k6
+          args:
+            - run
+            - /scripts/location-service-load.js
+          volumeMounts:
+            - name: load-script
+              mountPath: /scripts
+      volumes:
+        - name: load-script
+          configMap:
+            name: location-load-test-script

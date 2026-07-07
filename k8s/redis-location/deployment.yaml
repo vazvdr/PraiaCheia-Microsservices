@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis-location
+  namespace: praia-cheia
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: redis-location
+
+  template:
+    metadata:
+      labels:
+        app: redis-location
+
+    spec:
+      containers:
+        - name: redis-location
+
+          image: redis:8-alpine
+
+          ports:
+            - containerPort: 6379
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
