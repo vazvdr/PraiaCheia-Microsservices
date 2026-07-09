@@ -59,5 +59,8 @@ export class UserServiceController {
     return this.userServiceService.redefinirSenha(token, dto);
   }
 
-  
+  @Get('health')
+  health() {
+    return {status: 'UP', service: 'user-service', timestamp: new Date().toISOString()};
+  }  
 }
