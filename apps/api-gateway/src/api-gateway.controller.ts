@@ -7,6 +7,11 @@ export class ApiGatewayController {
 
   constructor(private readonly service: ApiGatewayService) { }
 
+  @Get('health')
+  health() {
+    return { status: 'UP', service: 'api-gateway', timestamp: new Date().toISOString() };
+  }
+
   @Post('usuarios/cadastro')
   cadastrar(@Body() body: any) {
     return this.service.cadastrarUsuario(body);
