@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm install
+RUN npm ci
 
 COPY . .
 
@@ -16,10 +16,13 @@ WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm install --omit=dev
+RUN npm ci --omit=dev
 
 COPY --from=builder /app/dist ./dist
 
-EXPOSE 3002
+# Recursos compartilhados
+COPY libs/common ./libs/common
+
+EXPOSE 3003
 
 CMD ["node", "dist/apps/beach-service/main.js"]

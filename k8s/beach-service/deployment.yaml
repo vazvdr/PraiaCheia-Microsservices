@@ -1,0 +1,57 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: beach-service
+  namespace: praia-cheia
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: beach-service
+
+  template:
+    metadata:
+      labels:
+        app: beach-service
+
+    spec:
+      containers:
+        - name: beach-service
+
+          image: beach-service:1.0
+          imagePullPolicy: Never
+
+          ports:
+            - containerPort: 3003
+
+          envFrom:
+            - configMapRef:
+                name: beach-service-config
+
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "256Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+
+          readinessProbe:
+            httpGet:
+              path: /praias/health
+              port: 3003
+
+            initialDelaySeconds: 10
+            periodSeconds: 5
+
+          livenessProbe:
+            httpGet:
+              path: /praias/health
+              port: 3003
+
+            initialDelaySeconds: 20
+            periodSeconds: 10

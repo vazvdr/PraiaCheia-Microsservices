@@ -5,13 +5,21 @@ import { BeachServiceService } from './beach-service.service';
 export class BeachServiceController {
 
   constructor(
-    private readonly service:
-      BeachServiceService,
+    private readonly service: BeachServiceService,
   ) { }
 
   @Get()
   listarPraias() {
     return this.service.listarPraias();
+  }
+
+  @Get('health')
+  health() {
+    return {
+      status: 'UP',
+      service: 'beach-service',
+      timestamp: new Date().toISOString(),
+    };
   }
 
 }
