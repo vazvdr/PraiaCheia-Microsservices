@@ -9,16 +9,11 @@ import { UserSecurity } from '../user.security';
 export class RedefinirSenhaUseCase {
 
     constructor(
-        private readonly jwtService:
-            JwtService,
-
-        private readonly userRepository:
-            UserRepository,
-
-        private readonly userSecurity:
-            UserSecurity,
+        private readonly jwtService: JwtService,
+        private readonly userRepository: UserRepository,
+        private readonly userSecurity: UserSecurity,
     ) { }
-
+    
     async redefinir(token: string, dto: RedefinirSenhaDto) {
         try {
             const payload = await this.jwtService.verifyAsync(token);

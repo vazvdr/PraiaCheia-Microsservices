@@ -13,14 +13,9 @@ export class LoginUsuarioUseCase {
         new Map<string, number>();
 
     constructor(
-        private readonly userRepository:
-            UserRepository,
-
-        private readonly userSecurity:
-            UserSecurity,
-
-        private readonly jwtService:
-            JwtService,
+        private readonly userRepository: UserRepository,
+        private readonly userSecurity: UserSecurity,
+        private readonly jwtService: JwtService,
     ) { }
 
 
@@ -67,7 +62,7 @@ export class LoginUsuarioUseCase {
                 sub: usuario.id,
                 email: usuario.email,
             }, {
-            expiresIn: '15m',
+            expiresIn: '2d',
         },
         );
         const refreshToken = await this.jwtService.signAsync(

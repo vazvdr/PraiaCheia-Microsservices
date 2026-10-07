@@ -12,10 +12,11 @@ export class RecuperarSenhaUseCase {
     private readonly rabbitMQ: RabbitMQService,
   ) { }
 
-  async recuperar( dto: RecuperarSenhaDto) {
+  async recuperar(dto: RecuperarSenhaDto) {
     const usuario = await this.userRepository.buscarPorEmail(
-        dto.email,
-      );
+      dto.email,
+    );
+
     if (!usuario) {
       return {
         mensagem:
@@ -23,31 +24,27 @@ export class RecuperarSenhaUseCase {
       };
     }
     const token = await this.jwtService.signAsync(
-        {
-          sub:
-            usuario.id,
-          email:
-            usuario.email,
-          finalidade:
-            'recuperar-senha',
-        },
-        {
-          expiresIn:
-            '5m',
-        },
-      );
+      {
+        sub: usuario.id,
+        email: usuario.email,
+        finalidade: 'recuperar-senha',
+      },
+      {
+        expiresIn: '5m',
+      },
+    );
+
     await this.rabbitMQ.publish(
       'usuario.recuperar-senha',
       {
-        email:
-          usuario.email,
+        email: usuario.email,
         token,
-        expiraEm:
-          '5 minutos',
+        expiraEm: '5 minutos',
       },
     );
     return {
-      mensagem: 'Se o e-mail existir, um link de recuperação será enviado.',
+      mensagem:
+        'Se o e-mail existir, um link de recuperação será enviado.',
     };
   }
 }

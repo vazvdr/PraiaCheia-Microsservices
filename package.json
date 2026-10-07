@@ -9,6 +9,7 @@
     "build": "nest build",
     "build:gateway": "nest build api-gateway",
     "build:user": "nest build user-service",
+    "build:email": "nest build email-service",
     "build:location": "nest build location-service",
     "build:beach": "nest build beach-service",
     "format": "prettier --write \"apps/**/*.ts\" \"libs/**/*.ts\"",
@@ -31,6 +32,7 @@
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand"
   },
   "dependencies": {
+    "@getbrevo/brevo": "^6.0.3",
     "@nestjs/axios": "^4.0.1",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.4",

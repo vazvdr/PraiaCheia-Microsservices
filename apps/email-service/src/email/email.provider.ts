@@ -1,25 +1,21 @@
 import { Injectable } from '@nestjs/common';
-import * as nodemailer from 'nodemailer';
+import { BrevoClient } from '@getbrevo/brevo';
 
 @Injectable()
 export class EmailProvider {
+    private readonly brevo = new BrevoClient({
+        apiKey: process.env.BREVO_API_KEY!,
+    });
 
-    private readonly transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST,
-            port: Number(process.env.SMTP_PORT),
-            secure: false,
-            auth: {
-                user: process.env.SMTP_USER,
-                pass: process.env.SMTP_PASS,
-            },
-        });
+    constructor() { }
 
     async enviar(to: string, subject: string, html: string) {
-        return this.transporter.sendMail({
-            from: `"Praia Cheia" <${process.env.SMTP_USER}>`,
-            to,
+        return this.brevo.transactionalEmails.sendTransacEmail({
+            sender: { name: process.env.BREVO_SENDER_NAME ?? 'Praia Cheia',
+                email: process.env.BREVO_SENDER_EMAIL!},
+            to: [{ email: to }],
             subject,
-            html,
+            htmlContent: html,
         });
     }
 }

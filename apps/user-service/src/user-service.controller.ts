@@ -55,12 +55,15 @@ export class UserServiceController {
   }
 
   @Post('redefinir-senha')
-  redefinirSenha(@Body() token: string, dto: RedefinirSenhaDto) {
-    return this.userServiceService.redefinirSenha(token, dto);
+  redefinirSenha(@Body() dto: RedefinirSenhaDto) {
+    return this.userServiceService.redefinirSenha(
+      dto.token,
+      dto,
+    );
   }
 
   @Get('health')
   health() {
-    return {status: 'UP', service: 'user-service', timestamp: new Date().toISOString()};
-  }  
+    return { status: 'UP', service: 'user-service', timestamp: new Date().toISOString() };
+  }
 }

@@ -31,7 +31,7 @@ export class RedisService
     }
     async set(key: string, value: string, ttl?: number) {
         if (ttl) {
-            await this.client.set(key, value,{ EX: ttl});
+            await this.client.set(key, value, { EX: ttl });
             return;
         }
         await this.client.set(key, value);
@@ -53,5 +53,15 @@ export class RedisService
     }
     async smembers(key: string) {
         return await this.client.sMembers(key);
+    }
+    async setJson(key: string, value: unknown, ttl?: number,) {
+        await this.set(key, JSON.stringify(value), ttl);
+    }
+    async getJson<T>(key: string): Promise<T | null> {
+        const value = await this.get(key);
+        if (!value) {
+            return null;
+        }
+        return JSON.parse(value) as T;
     }
 }
