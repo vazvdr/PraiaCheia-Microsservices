@@ -1,4 +1,4 @@
-/*import {
+import {
     Global,
     Module,
 } from '@nestjs/common';
@@ -21,4 +21,4 @@ import {
     ],
 
 })
-export class RedisModule {}*/
+export class RedisModule {}

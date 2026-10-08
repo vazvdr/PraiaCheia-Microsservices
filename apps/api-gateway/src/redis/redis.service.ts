@@ -1,4 +1,4 @@
-/*import {
+import {
     Injectable,
     OnModuleDestroy,
     OnModuleInit,
@@ -67,4 +67,4 @@ export class RedisService
             chave,
         );
     }
-}*/
+}
