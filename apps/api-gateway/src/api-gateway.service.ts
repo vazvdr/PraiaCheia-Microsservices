@@ -34,20 +34,18 @@ export class ApiGatewayService {
       );
       return response.data;
     } catch (error: any) {
-      console.error('[API-GATEWAY] Erro ao cadastrar usuário:', {
-        message: error?.message,
-        code: error?.code,
-        status: error?.response?.status,
-        data: error?.response?.data,
-        url: `${this.config.get<string>('USER_SERVICE_URL')}/usuarios/cadastro`,
-      });
+      const status =
+        error?.response?.status ??
+        500;
 
-      const status = error?.response?.status ?? 500;
-      const data = error?.response?.data;
+      const data =
+        error?.response?.data;
 
       throw new HttpException(
         data ?? {
-          message: error?.message ?? 'Erro ao realizar cadastro.',
+          message:
+            error?.message ??
+            'Erro ao realizar cadastro.',
         },
         status,
       );
