@@ -8,11 +8,13 @@ RUN npm ci
 
 COPY . .
 
-RUN npm run build api-gateway
+RUN npm run build:gateway
 
 FROM node:22-alpine
 
 WORKDIR /app
+
+ENV NODE_ENV=production
 
 COPY package*.json ./
 

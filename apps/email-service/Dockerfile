@@ -4,22 +4,24 @@ WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm install
+RUN npm ci
 
 COPY . .
 
-RUN npm run build email-service
+RUN npm run build:email
 
 FROM node:22-alpine
 
 WORKDIR /app
 
+ENV NODE_ENV=production
+
 COPY package*.json ./
 
-RUN npm install --omit=dev
+RUN npm ci --omit=dev
 
 COPY --from=builder /app/dist ./dist
 
-EXPOSE 3005
+EXPOSE 3002
 
 CMD ["node", "dist/apps/email-service/main.js"]

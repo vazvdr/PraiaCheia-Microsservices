@@ -8,20 +8,19 @@ RUN npm ci
 
 COPY . .
 
-RUN npm run build beach-service
+RUN npm run build:beach
 
 FROM node:22-alpine
 
 WORKDIR /app
+
+ENV NODE_ENV=production
 
 COPY package*.json ./
 
 RUN npm ci --omit=dev
 
 COPY --from=builder /app/dist ./dist
-
-# Recursos compartilhados
-COPY libs/common ./libs/common
 
 EXPOSE 3003
 
