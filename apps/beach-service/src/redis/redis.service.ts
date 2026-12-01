@@ -1,5 +1,4 @@
 import { Injectable, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-
 import { createClient, RedisClientType } from 'redis';
 
 @Injectable()

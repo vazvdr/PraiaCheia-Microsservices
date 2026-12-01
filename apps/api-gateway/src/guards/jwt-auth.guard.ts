@@ -1,41 +1,51 @@
-import { CanActivate, ExecutionContext, Injectable, UnauthorizedException } from '@nestjs/common';
+import {
+  CanActivate,
+  ExecutionContext,
+  Injectable,
+  UnauthorizedException,
+} from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
+import { AuthenticatedRequest, JwtPayload } from '../types/api-gateway.types';
 
 @Injectable()
-export class JwtAuthGuard
-  implements CanActivate {
-
+export class JwtAuthGuard implements CanActivate {
   constructor(
     private readonly jwtService: JwtService,
   ) {}
 
-  async canActivate(context: ExecutionContext ): Promise<boolean> {
-    const request = context.switchToHttp().getRequest();
+  async canActivate(
+    context: ExecutionContext,
+  ): Promise<boolean> {
+    const request =
+      context.switchToHttp().getRequest<AuthenticatedRequest>();
+
     const authHeader = request.headers.authorization;
+
     if (!authHeader) {
       throw new UnauthorizedException(
         'Token não informado',
       );
     }
+
     const [type, token] = authHeader.split(' ');
-    if (
-      type !== 'Bearer' ||
-      !token
-    ) {
+
+    if (type !== 'Bearer' || !token) {
       throw new UnauthorizedException(
         'Token inválido',
       );
     }
+
     try {
       const payload =
-        await this.jwtService.verifyAsync(
+        await this.jwtService.verifyAsync<JwtPayload>(
           token,
           {
-            secret:
-              process.env.JWT_SECRET,
+            secret: process.env.JWT_SECRET,
           },
         );
+
       request.user = payload;
+
       return true;
     } catch {
       throw new UnauthorizedException(

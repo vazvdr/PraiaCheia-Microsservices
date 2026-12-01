@@ -1,11 +1,33 @@
-import { Body, Controller, Delete, Get, Headers, HttpException, Post, Put, Req, UseGuards } from '@nestjs/common';
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  Headers,
+  HttpException,
+  Post,
+  Put,
+  Req,
+  UseGuards,
+} from '@nestjs/common';
+import { isAxiosError } from 'axios';
 import { ApiGatewayService } from './api-gateway.service';
 import { JwtAuthGuard } from './guards/jwt-auth.guard';
 import { PraiasRateLimitGuard } from './guards/praias-rate-limit.guards';
+import type {
+  AuthenticatedRequest,
+  CadastrarUsuarioRequest,
+  DeletarContaRequest,
+  EditarPerfilRequest,
+  LocalizacaoRequest,
+  LoginUsuarioRequest,
+  RecuperarSenhaRequest,
+  RedefinirSenhaRequest,
+  RefreshTokenRequest,
+} from './types/api-gateway.types';
 
 @Controller()
 export class ApiGatewayController {
-
   constructor(
     private readonly service: ApiGatewayService,
   ) { }
@@ -20,52 +42,71 @@ export class ApiGatewayController {
   }
 
   @Post('usuarios/cadastro')
-  cadastrar(@Body() body: any) {
+  cadastrar(
+    @Body() body: CadastrarUsuarioRequest,
+  ) {
     return this.service.cadastrarUsuario(body);
   }
+
   @Post('usuarios/login')
-  login(@Body() body: any) {
+  login(
+    @Body() body: LoginUsuarioRequest,
+  ) {
     return this.service.login(body);
   }
+
   @Post('usuarios/refresh')
-  refresh(@Body() body: any) {
+  refresh(
+    @Body() body: RefreshTokenRequest,
+  ) {
     return this.service.refresh(body);
   }
+
   @Get('usuarios/perfil')
   @UseGuards(JwtAuthGuard)
-  buscarPerfil(@Req() req) {
-    return this.service.buscarPerfil(req.user.sub);
+  buscarPerfil(
+    @Req() req: AuthenticatedRequest,
+  ) {
+    return this.service.buscarPerfil(
+      req.user.sub,
+    );
   }
+
   @Put('usuarios/editar')
   @UseGuards(JwtAuthGuard)
   editarPerfil(
-    @Req() req,
-    @Body() body: any,
+    @Req() req: AuthenticatedRequest,
+    @Body() body: EditarPerfilRequest,
   ) {
     return this.service.editarPerfil(
       req.user.sub,
       body,
     );
   }
+
   @Delete('usuarios/deletar')
   @UseGuards(JwtAuthGuard)
   deletarConta(
-    @Req() req,
-    @Body() body: any,
+    @Req() req: AuthenticatedRequest,
+    @Body() body: DeletarContaRequest,
   ) {
     return this.service.deletarConta(
       req.user.sub,
       body,
     );
   }
+
   @Post('usuarios/recuperar-senha')
-  recuperarSenha(@Body() body: any) {
+  recuperarSenha(
+    @Body() body: RecuperarSenhaRequest,
+  ) {
     return this.service.recuperarSenha(body);
   }
+
   @Post('usuarios/redefinir-senha')
   async redefinirSenha(
     @Headers('authorization') authorization: string,
-    @Body() body: any,
+    @Body() body: RedefinirSenhaRequest,
   ) {
     const token = authorization.replace(
       'Bearer ',
@@ -77,17 +118,32 @@ export class ApiGatewayController {
         token,
         body,
       );
-    } catch (error: any) {
+    } catch (error: unknown) {
       const status =
-        error?.response?.status ??
-        error?.status ??
-        500;
+        error instanceof HttpException
+          ? error.getStatus()
+          : isAxiosError(error)
+            ? error.response?.status ?? 500
+            : 500;
+
+      const responseData =
+        isAxiosError(error)
+          ? error.response?.data
+          : error instanceof HttpException
+            ? error.getResponse()
+            : undefined;
+
+      const data =
+        typeof responseData === 'object' &&
+          responseData !== null
+          ? responseData as Record<string, unknown>
+          : undefined;
 
       const message =
-        error?.response?.data?.message ??
-        error?.response?.message ??
-        error?.message ??
-        'Não foi possível redefinir a senha.';
+        data?.message ??
+        (error instanceof Error
+          ? error.message
+          : 'Não foi possível redefinir a senha.');
 
       throw new HttpException(
         {
@@ -108,8 +164,8 @@ export class ApiGatewayController {
   @Post('localizacao')
   @UseGuards(JwtAuthGuard)
   atualizarLocalizacao(
-    @Req() req,
-    @Body() body: any,
+    @Req() req: AuthenticatedRequest,
+    @Body() body: LocalizacaoRequest,
   ) {
     return this.service.atualizarLocalizacao(
       req.user.sub,

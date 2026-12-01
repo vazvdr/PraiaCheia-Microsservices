@@ -1,5 +1,4 @@
-import {
-    Injectable,
+import {    Injectable,
     Logger,
 } from '@nestjs/common';
 
@@ -185,8 +184,6 @@ export class AtualizarLocalizacaoUseCase {
                             2,
                         ),
                     );
-
-
                 return distancia <= 0.01;
             },
         );
