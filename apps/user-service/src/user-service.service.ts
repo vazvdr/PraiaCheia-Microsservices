@@ -39,8 +39,8 @@ export class UserServiceService {
   cadastrar(dto: CadastrarUsuarioDto) {
     return this.cadastrarUsuarioUseCase.cadastrar(dto);
   }
-  login(dto: LoginUsuarioDto, ip: string) {
-    return this.loginUsuarioUseCase.login(dto, ip)
+  login(dto: LoginUsuarioDto) {
+    return this.loginUsuarioUseCase.login(dto);
   }
   refresh(dto: RefreshTokenDto) {
     return this.usuarioRefreshUseCase.refresh(dto);

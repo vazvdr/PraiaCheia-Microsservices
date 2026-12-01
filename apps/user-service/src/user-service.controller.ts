@@ -21,8 +21,8 @@ export class UserServiceController {
   }
 
   @Post('login')
-  login(@Body() dto: LoginUsuarioDto, @Req() req) {
-    return this.userServiceService.login(dto, req.ip);
+  login(@Body() dto: LoginUsuarioDto) {
+    return this.userServiceService.login(dto);
   }
 
   @Post('refresh')
