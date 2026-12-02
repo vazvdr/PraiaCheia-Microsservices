@@ -406,5 +406,39 @@
     "largura": "60 metros",
     "extensao": "2.8 km",
     "imagem": { "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804379/Grumari_p77gzz.jpg" }
+  },
+  {
+    "nome": "Casa Rodrigo",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.8424527,
+      "lon": -43.3031651
+    },
+    "bairro": "Teste",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Ponto fictício utilizado exclusivamente para testar o recebimento de localização e a publicação de eventos no RabbitMQ.",
+    "largura": "N/A",
+    "extensao": "N/A",
+    "imagem": {
+      "url": ""
+    }
+  },
+  {
+    "nome": "Casa Vanderson",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.886218981550808,
+      "lon": -43.55404390246167
+    },
+    "bairro": "Teste",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Ponto fictício utilizado exclusivamente para testar o recebimento de localização e a publicação de eventos no RabbitMQ.",
+    "largura": "N/A",
+    "extensao": "N/A",
+    "imagem": {
+      "url": ""
+    }
   }
 ]
