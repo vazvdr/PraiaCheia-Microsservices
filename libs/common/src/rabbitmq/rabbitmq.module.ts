@@ -1,9 +1,9 @@
 import { Global, Module } from '@nestjs/common';
-import { RabbitMQService } from './rabbitmq.service';
+import { RabbitMQCenter } from './rabbitmq.service';
 
 @Global()
 @Module({
-    providers: [RabbitMQService],
-    exports: [RabbitMQService],
+    providers: [RabbitMQCenter],
+    exports: [RabbitMQCenter],
 })
 export class RabbitMQModule {}

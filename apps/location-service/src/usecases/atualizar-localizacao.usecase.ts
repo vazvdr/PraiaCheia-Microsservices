@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { PRAIAS, RabbitMQService } from '@app/common';
+import { PRAIAS, RabbitMQCenter } from '@app/common';
 import { LocalizacaoDto } from '../dto/localizacao.dto';
 import { RedisService } from '../redis/redis.service';
 
@@ -7,7 +7,7 @@ import { RedisService } from '../redis/redis.service';
 export class AtualizarLocalizacaoUseCase {
 
     constructor(
-        private readonly rabbitMQ: RabbitMQService,
+        private readonly rabbitMQ: RabbitMQCenter,
         private readonly redis: RedisService,
     ) { }
 
