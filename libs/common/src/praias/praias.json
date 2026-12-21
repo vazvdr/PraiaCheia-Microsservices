@@ -519,7 +519,12 @@
     "bairro": "NanNanNanNan",
     "cidade": "NanNanNanNanNan",
     "estado": "NanNanNanNan",
-    "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia."
+    "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
+    "largura": "N/A",
+    "extensao": "N/A",
+    "imagem": {
+      "url": ""
+    }
   },
   {
     "nome": "Casa teste - Chefe",
@@ -529,8 +534,13 @@
       "lon": -43.3110000
     },
     "bairro": "NanNanNanNan",
-    "cidade": "NanNanNanNan",
+    "cidade": "NanNanNanNanNan",
     "estado": "NanNanNanNan",
-    "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia."
+    "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
+    "largura": "N/A",
+    "extensao": "N/A",
+    "imagem": {
+      "url": ""
+    }
   }
 ]
