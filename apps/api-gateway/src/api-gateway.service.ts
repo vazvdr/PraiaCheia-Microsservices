@@ -10,7 +10,7 @@ import { gerarChavesLogin, LOGIN_MAX_ATTEMPTS, LOGIN_WINDOW_SECONDS, LOGIN_BLOCK
 
 @Injectable()
 export class ApiGatewayService {
-  constructor(private readonly http: HttpService, private readonly config: ConfigService, private readonly redis: RedisService) {}
+  constructor(private readonly http: HttpService, private readonly config: ConfigService, private readonly redis: RedisService) { }
 
   private getHeaders() {
     return { headers: { 'x-internal-key': this.config.get<string>('INTERNAL_API_KEY') } };
@@ -139,11 +139,26 @@ export class ApiGatewayService {
     }
   }
 
-  async atualizarLocalizacao(userId: string, body: LocalizacaoRequest) {
+  async atualizarLocalizacao(
+    userId: string,
+    body: LocalizacaoRequest,
+    origem: string,
+  ) {
     try {
-      const response = await firstValueFrom(this.http.post(`${this.config.get<string>('LOCATION_SERVICE_URL')}/localizacao`, body, {
-        headers: { 'x-internal-key': this.config.get<string>('INTERNAL_API_KEY'), 'x-user-id': userId },
-      }));
+      const response = await firstValueFrom(
+        this.http.post(
+          `${this.config.get<string>('LOCATION_SERVICE_URL')}/localizacao`,
+          body,
+          {
+            headers: {
+              'x-internal-key': this.config.get<string>('INTERNAL_API_KEY'),
+              'x-user-id': userId,
+              'x-location-source': origem,
+            },
+          },
+        ),
+      );
+
       return response.data;
     } catch (error: unknown) {
       this.tratarErro(error, 'Erro ao atualizar localização.');

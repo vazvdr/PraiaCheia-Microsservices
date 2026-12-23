@@ -8,7 +8,7 @@ import type { AuthenticatedRequest, CadastrarUsuarioRequest, DeletarContaRequest
 
 @Controller()
 export class ApiGatewayController {
-  constructor(private readonly service: ApiGatewayService) {}
+  constructor(private readonly service: ApiGatewayService) { }
 
   @Get('health')
   health() {
@@ -69,7 +69,15 @@ export class ApiGatewayController {
 
   @Post('localizacao')
   @UseGuards(JwtAuthGuard)
-  atualizarLocalizacao(@Req() req: AuthenticatedRequest, @Body() body: LocalizacaoRequest) {
-    return this.service.atualizarLocalizacao(req.user.sub, body);
+  atualizarLocalizacao(
+    @Req() req: AuthenticatedRequest,
+    @Body() body: LocalizacaoRequest,
+    @Headers('x-location-source') origem: string,
+  ) {
+    return this.service.atualizarLocalizacao(
+      req.user.sub,
+      body,
+      origem ?? 'unknown',
+    );
   }
 }
