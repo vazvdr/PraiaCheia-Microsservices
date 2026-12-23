@@ -542,5 +542,22 @@
     "imagem": {
       "url": ""
     }
+  },
+  {
+    "nome": "Praia dos Ubás",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.841102,
+      "lon": -42.212724
+    },
+    "bairro": "Ubás",
+    "cidade": "Iguaba Grande",
+    "estado": "Rio de Janeiro",
+    "largura": "10 metros",
+    "extensao": "1.2 km",
+    "informacoes": "Lotação: tranquila em dias de semana e moderada a alta nos finais de semana, feriados e alta temporada. Mar: praia lagunar (Lagoa de Araruama) de águas rasas, calmas, mornas e cristalinas, certificada com o selo Bandeira Azul e ideal para famílias e crianças. Estacionamento: vagas ao longo da Rodovia Amaral Peixoto, próximo à orla. Gastronomia: conta com quiosque de apoio na orla e opções próximas na rodovia. Esportes: propícia para caminhadas no calçadão, stand-up paddle, canoagem/va'a, vela, remo e atividades náuticas.",
+    "imagem": {
+      "url": ""
+    }
   }
 ]
