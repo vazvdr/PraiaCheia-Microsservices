@@ -559,5 +559,22 @@
     "imagem": {
       "url": ""
     }
+  },
+  {
+    "nome": "Sopotó — Iguaba Grande",
+    "tipo": "beach",
+    "centro": {
+      "lat": -22.8312322,
+      "lon": -42.230429
+    },
+    "bairro": "Sopotó",
+    "cidade": "Iguaba Grande",
+    "estado": "Rio de Janeiro",
+    "largura": "A confirmar",
+    "extensao": "A confirmar",
+    "informacoes": "Casa de teste",
+    "imagem": {
+      "url": ""
+    }
   }
 ]
