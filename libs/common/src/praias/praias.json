@@ -520,8 +520,8 @@
     "cidade": "NanNanNanNanNan",
     "estado": "NanNanNanNan",
     "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
-    "largura": "N/A",
-    "extensao": "N/A",
+    "largura": "10 metros",
+    "extensao": "20 metros",
     "imagem": {
       "url": ""
     }
