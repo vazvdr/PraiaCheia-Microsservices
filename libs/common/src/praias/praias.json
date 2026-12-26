@@ -520,8 +520,8 @@
     "cidade": "NanNanNanNanNan",
     "estado": "NanNanNanNan",
     "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
-    "largura": "10 metros",
-    "extensao": "20 metros",
+    "largura": "40 metros",
+    "extensao": "40 metros",
     "imagem": {
       "url": ""
     }
@@ -537,8 +537,8 @@
     "cidade": "NanNanNanNanNan",
     "estado": "NanNanNanNan",
     "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
-    "largura": "N/A",
-    "extensao": "N/A",
+    "largura": "40 metros",
+    "extensao": "40 metros",
     "imagem": {
       "url": ""
     }
@@ -570,8 +570,8 @@
     "bairro": "Sopotó",
     "cidade": "Iguaba Grande",
     "estado": "Rio de Janeiro",
-    "largura": "A confirmar",
-    "extensao": "A confirmar",
+    "largura": "40 metros",
+    "extensao": "40 metros",
     "informacoes": "Casa de teste",
     "imagem": {
       "url": ""

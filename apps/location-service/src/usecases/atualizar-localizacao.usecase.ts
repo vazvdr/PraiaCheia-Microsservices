@@ -111,13 +111,29 @@ export class AtualizarLocalizacaoUseCase {
         return raioTerra * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     }
 
+
     private converterMetros(valor: string | number): number | null {
-        if (typeof valor === 'number') return valor > 0 ? valor : null;
-        if (!valor || /confirmar|indefinido|não informado/i.test(valor)) return null;
-        const resultado = valor.replace(',', '.').match(/(\d+(?:\.\d+)?)\s*(km|metros?|m)\b/i);
-        if (!resultado) return null;
+        if (typeof valor === 'number') {
+            return Number.isFinite(valor) && valor > 0 ? valor : null;
+        }
+
+        if (!valor || /confirmar|indefinido|não informado/i.test(valor)) {
+            return null;
+        }
+
+        const resultado = valor.trim().replace(',', '.').match(/^(\d+(?:\.\d+)?)\s*(km|metros?|m)$/i);
+
+        if (!resultado) {
+            return null;
+        }
+
         const medida = Number(resultado[1]);
-        return medida > 0 ? medida * (/km/i.test(resultado[2]) ? 1000 : 1) : null;
+
+        if (!Number.isFinite(medida) || medida <= 0) {
+            return null;
+        }
+
+        return medida * (/^km$/i.test(resultado[2]) ? 1000 : 1);
     }
 
     private buscarPraia(latitude: number, longitude: number) {
@@ -125,16 +141,24 @@ export class AtualizarLocalizacaoUseCase {
             const largura = this.converterMetros(praia.largura);
             const extensao = this.converterMetros(praia.extensao);
 
-            if (!largura || !extensao) {
+            if (largura === null || extensao === null) {
                 return false;
             }
 
             const metrosPorGrauLatitude = 111320;
-            const metrosPorGrauLongitude = 111320 * Math.cos(latitude * Math.PI / 180);
-            const diferencaLatitude = Math.abs(latitude - praia.centro.lat) * metrosPorGrauLatitude;
-            const diferencaLongitude = Math.abs(longitude - praia.centro.lon) * metrosPorGrauLongitude;
+            const metrosPorGrauLongitude =
+                111320 * Math.cos(praia.centro.lat * Math.PI / 180);
 
-            return diferencaLatitude <= extensao / 2 && diferencaLongitude <= largura / 2;
+            const diferencaLatitude =
+                Math.abs(latitude - praia.centro.lat) * metrosPorGrauLatitude;
+
+            const diferencaLongitude =
+                Math.abs(longitude - praia.centro.lon) * metrosPorGrauLongitude;
+
+            return (
+                diferencaLatitude <= extensao / 2 &&
+                diferencaLongitude <= largura / 2
+            );
         });
     }
 }
