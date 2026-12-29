@@ -10,5 +10,6 @@ export interface Praia {
     estado: string;
     largura: string;
     extensao: string;
-    informacoes: string;
+    informacoes?: string;
+    perimetro?: [number, number][];
 }

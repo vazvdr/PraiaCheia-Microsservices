@@ -53,29 +53,53 @@ export class AtualizarLocalizacaoUseCase {
 
     private async registrarEntrada(praia: string, dto: LocalizacaoDto, timestamp: string, origem: OrigemLocalizacao, chavePraia: string, chaveUltimaLocalizacao: string): Promise<void> {
         await this.redis.set(chavePraia, praia);
+
         try {
             await this.rabbitMQ.publish('usuario.entrou.praia', {
-                usuarioId: dto.usuarioId, praia, latitude: dto.latitude, longitude: dto.longitude, timestamp,
+                usuarioId: dto.usuarioId,
+                praia,
+                latitude: dto.latitude,
+                longitude: dto.longitude,
+                timestamp,
             });
         } catch (error) {
             await this.redis.del(chavePraia);
             throw error;
         }
-        await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({ latitude: dto.latitude, longitude: dto.longitude }));
+
+        await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({
+            latitude: dto.latitude,
+            longitude: dto.longitude,
+        }));
+
         this.logger.log(`Usuário entrou na praia | usuarioId: ${dto.usuarioId} | praia: ${praia} | origem: ${origem} | horário: ${timestamp}`);
     }
 
     private async verificarRenovacao(praia: string, dto: LocalizacaoDto, timestamp: string, origem: OrigemLocalizacao, chaveUltimaLocalizacao: string): Promise<void> {
         const ultimaLocalizacao = await this.redis.get(chaveUltimaLocalizacao);
+
         if (!ultimaLocalizacao) {
             await this.publicarEntrada(praia, dto, timestamp);
-            await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({ latitude: dto.latitude, longitude: dto.longitude }));
+            await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({
+                latitude: dto.latitude,
+                longitude: dto.longitude,
+            }));
+
             this.logger.log(`Localização renovada | usuarioId: ${dto.usuarioId} | praia: ${praia} | motivo: coordenada anterior indisponível | origem: ${origem}`);
             return;
         }
 
-        const coordenadas = JSON.parse(ultimaLocalizacao) as { latitude: number; longitude: number };
-        const distancia = this.calcularDistancia(coordenadas.latitude, coordenadas.longitude, dto.latitude, dto.longitude);
+        const coordenadas = JSON.parse(ultimaLocalizacao) as {
+            latitude: number;
+            longitude: number;
+        };
+
+        const distancia = this.calcularDistancia(
+            coordenadas.latitude,
+            coordenadas.longitude,
+            dto.latitude,
+            dto.longitude,
+        );
 
         if (distancia < this.distanciaMinimaMetros) {
             this.logger.log(`Renovação não publicada | usuarioId: ${dto.usuarioId} | praia: ${praia} | deslocamento: ${distancia.toFixed(2)}m | mínimo: ${this.distanciaMinimaMetros}m | origem: ${origem}`);
@@ -83,34 +107,49 @@ export class AtualizarLocalizacaoUseCase {
         }
 
         await this.publicarEntrada(praia, dto, timestamp);
-        await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({ latitude: dto.latitude, longitude: dto.longitude }));
+        await this.redis.set(chaveUltimaLocalizacao, JSON.stringify({
+            latitude: dto.latitude,
+            longitude: dto.longitude,
+        }));
+
         this.logger.log(`Localização renovada | usuarioId: ${dto.usuarioId} | praia: ${praia} | deslocamento: ${distancia.toFixed(2)}m | origem: ${origem}`);
     }
 
     private async publicarEntrada(praia: string, dto: LocalizacaoDto, timestamp: string): Promise<void> {
         await this.rabbitMQ.publish('usuario.entrou.praia', {
-            usuarioId: dto.usuarioId, praia, latitude: dto.latitude, longitude: dto.longitude, timestamp,
+            usuarioId: dto.usuarioId,
+            praia,
+            latitude: dto.latitude,
+            longitude: dto.longitude,
+            timestamp,
         });
     }
 
     private async publicarSaida(praia: string, dto: LocalizacaoDto, timestamp: string, origem: OrigemLocalizacao): Promise<void> {
         await this.rabbitMQ.publish('usuario.saiu.praia', {
-            usuarioId: dto.usuarioId, praia, latitude: dto.latitude, longitude: dto.longitude, timestamp,
+            usuarioId: dto.usuarioId,
+            praia,
+            latitude: dto.latitude,
+            longitude: dto.longitude,
+            timestamp,
         });
+
         this.logger.log(`Evento de saída publicado | usuarioId: ${dto.usuarioId} | praia: ${praia} | origem: ${origem} | horário: ${timestamp}`);
     }
 
     private calcularDistancia(latitude1: number, longitude1: number, latitude2: number, longitude2: number): number {
         const raioTerra = 6371000;
         const radianos = (graus: number) => graus * Math.PI / 180;
+
         const diferencaLatitude = radianos(latitude2 - latitude1);
         const diferencaLongitude = radianos(longitude2 - longitude1);
+
         const a = Math.sin(diferencaLatitude / 2) ** 2 +
             Math.cos(radianos(latitude1)) * Math.cos(radianos(latitude2)) *
             Math.sin(diferencaLongitude / 2) ** 2;
+
         return raioTerra * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     }
-
 
     private converterMetros(valor: string | number): number | null {
         if (typeof valor === 'number') {
@@ -138,6 +177,14 @@ export class AtualizarLocalizacaoUseCase {
 
     private buscarPraia(latitude: number, longitude: number) {
         return PRAIAS.find(praia => {
+            if (praia.perimetro && praia.perimetro.length >= 4) {
+                return this.pontoDentroDoPoligono(
+                    longitude,
+                    latitude,
+                    praia.perimetro,
+                );
+            }
+
             const largura = this.converterMetros(praia.largura);
             const extensao = this.converterMetros(praia.extensao);
 
@@ -160,5 +207,67 @@ export class AtualizarLocalizacaoUseCase {
                 diferencaLongitude <= largura / 2
             );
         });
+    }
+
+    private pontoDentroDoPoligono(
+        longitude: number,
+        latitude: number,
+        perimetro: [number, number][],
+    ): boolean {
+        let dentro = false;
+
+        for (let i = 0, j = perimetro.length - 1; i < perimetro.length; j = i++) {
+            const [longitudeA, latitudeA] = perimetro[i];
+            const [longitudeB, latitudeB] = perimetro[j];
+
+            if (this.pontoNaBorda(
+                longitude,
+                latitude,
+                longitudeA,
+                latitudeA,
+                longitudeB,
+                latitudeB,
+            )) {
+                return true;
+            }
+
+            const cruza =
+                (latitudeA > latitude) !== (latitudeB > latitude) &&
+                longitude <
+                ((longitudeB - longitudeA) * (latitude - latitudeA)) /
+                (latitudeB - latitudeA) + longitudeA;
+
+            if (cruza) {
+                dentro = !dentro;
+            }
+        }
+
+        return dentro;
+    }
+
+    private pontoNaBorda(
+        longitude: number,
+        latitude: number,
+        longitudeA: number,
+        latitudeA: number,
+        longitudeB: number,
+        latitudeB: number,
+    ): boolean {
+        const tolerancia = 1e-10;
+
+        const produtoVetorial =
+            (latitude - latitudeA) * (longitudeB - longitudeA) -
+            (longitude - longitudeA) * (latitudeB - latitudeA);
+
+        if (Math.abs(produtoVetorial) > tolerancia) {
+            return false;
+        }
+
+        return (
+            longitude >= Math.min(longitudeA, longitudeB) - tolerancia &&
+            longitude <= Math.max(longitudeA, longitudeB) + tolerancia &&
+            latitude >= Math.min(latitudeA, latitudeB) - tolerancia &&
+            latitude <= Math.max(latitudeA, latitudeB) + tolerancia
+        );
     }
 }

@@ -11,6 +11,13 @@
     "estado": "Rio de Janeiro",
     "largura": "90 metros",
     "extensao": "0.7 km",
+    "perimetro": [
+      [ -43.164799, -22.961490 ],
+      [ -43.164079, -22.961954 ],
+      [ -43.168001, -22.967110 ],
+      [ -43.168721, -22.966646 ],
+      [ -43.164799, -22.961490 ]
+    ],
     "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla; presença frequente de flanelinhas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804110/Copacabana-Posto1_mlicbu.webp"
@@ -28,6 +35,13 @@
     "estado": "Rio de Janeiro",
     "largura": "95 metros",
     "extensao": "0.8 km",
+    "perimetro": [
+      [ -43.172131, -22.963441 ],
+      [ -43.171441, -22.964013 ],
+      [ -43.176669, -22.969359 ],
+      [ -43.177359, -22.968787 ],
+      [ -43.172131, -22.963441 ]
+    ],
     "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados no bairro. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804158/Copacabana-Posto2_thwdb6.avif"
@@ -45,6 +59,13 @@
     "estado": "Rio de Janeiro",
     "largura": "100 metros",
     "extensao": "0.8 km",
+    "perimetro": [
+      [ -43.177424, -22.966259 ],
+      [ -43.176770, -22.966927 ],
+      [ -43.182577, -22.971741 ],
+      [ -43.183231, -22.971073 ],
+      [ -43.177424, -22.966259 ]
+    ],
     "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla, com opções variadas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804210/Copacabana-Posto3_uri5um.avif"
@@ -62,6 +83,13 @@
     "estado": "Rio de Janeiro",
     "largura": "110 metros",
     "extensao": "0.9 km",
+    "perimetro": [
+      [ -43.183867, -22.970118 ],
+      [ -43.183205, -22.970898 ],
+      [ -43.190133, -22.975882 ],
+      [ -43.190795, -22.975102 ],
+      [ -43.183867, -22.970118 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: ótima oferta de quiosques e restaurantes, incluindo opções mais turísticas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804211/Copacabana-Posto4_m8ofpb.webp"
@@ -71,14 +99,21 @@
     "nome": "Copacabana — Posto 5",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9757,
-      "lon": -43.1912
+      "lat": -22.9786,
+      "lon": -43.1904
     },
     "bairro": "Copacabana",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "115 metros",
-    "extensao": "0.9 km",
+    "extensao": "0.8 km",
+    "perimetro": [
+      [ -43.191250, -22.975420 ],
+      [ -43.190135, -22.975550 ],
+      [ -43.189550, -22.981780 ],
+      [ -43.190665, -22.981650 ],
+      [ -43.191250, -22.975420 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; geralmente bom para banho. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes variados na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e área de exercícios ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804378/Copacabana-Posto5_ahrnoi.avif"
@@ -96,6 +131,13 @@
     "estado": "Rio de Janeiro",
     "largura": "120 metros",
     "extensao": "0.8 km",
+    "perimetro": [
+      [ -43.190325, -22.982863 ],
+      [ -43.189157, -22.982769 ],
+      [ -43.188475, -22.989937 ],
+      [ -43.189643, -22.990031 ],
+      [ -43.190325, -22.982863 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, podendo ficar mais agitado em dias de vento; bom para banho com atenção. Estacionamento: poucas vagas na orla (presença frequente de flanelinhas); alguns estacionamentos privados próximos ao Forte. Gastronomia: boa oferta de quiosques e restaurantes, incluindo opções tradicionais da região. Esportes: destaque para escolas de surf, área de pesca, ciclovia, corrida, caminhada e atividades esportivas ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804379/Copacabana-Posto6_oxgmsp.avif"
@@ -112,7 +154,14 @@
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "120 metros",
-    "extensao": "2.0 km",
+    "extensao": "1.15 km",
+    "perimetro": [
+      [ -43.2921361, -23.0140901 ],
+      [ -43.2922406, -23.0151693 ],
+      [ -43.3034195, -23.0142433 ],
+      [ -43.3033150, -23.0131641 ],
+      [ -43.2921361, -23.0140901 ]
+    ],
     "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados. Mar: moderado a agitado; ondas constantes, bom para surf e bodyboard. Estacionamento: vagas razoáveis na orla, mas com presença frequente de flanelinhas; algumas opções privadas próximas. Gastronomia: quiosques espaçados e alguns restaurantes próximos ao início da Barra. Esportes: forte presença de surfistas; ciclovia, corrida, caminhada e áreas de exercícios.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804105/BarradaTijuca-Posto1_kr2uqq.jpg"
@@ -122,14 +171,21 @@
     "nome": "Barra da Tijuca — Posto 2 (Praia do Pepê)",
     "tipo": "beach",
     "centro": {
-      "lat": -23.014,
-      "lon": -43.3141
+      "lat": -23.0136500,
+      "lon": -43.3092000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "140 metros",
-    "extensao": "2.2 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3042787, -23.0134231 ],
+      [ -43.3044005, -23.0146822 ],
+      [ -43.3141213, -23.0138769 ],
+      [ -43.3139995, -23.0126178 ],
+      [ -43.3042787, -23.0134231 ]
+    ],
     "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana. Mar: moderado; bom para banho, podendo ficar mais agitado em dias de vento. Estacionamento: vagas limitadas nos trechos mais movimentados; presença de flanelinhas; estacionamentos privados nas ruas internas. Gastronomia: quiosques padronizados e boa oferta de restaurantes ao redor. Esportes: ciclovia, corrida, caminhada, vôlei e futevôlei.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804106/BarradaTijuca-Posto2_bttuhn.jpg"
@@ -139,14 +195,21 @@
     "nome": "Barra da Tijuca — Posto 3",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0128,
-      "lon": -43.3183
+      "lat": -23.0127500,
+      "lon": -43.3192000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "130 metros",
-    "extensao": "2.0 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3142830, -23.0125681 ],
+      [ -43.3143962, -23.0137372 ],
+      [ -43.3241170, -23.0129319 ],
+      [ -43.3240038, -23.0117628 ],
+      [ -43.3142830, -23.0125681 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana. Mar: moderado; alterna entre períodos calmos e ondas mais fortes. Estacionamento: poucas vagas na orla (flanelinhas frequentes); opções privadas nos condomínios e centros comerciais próximos. Gastronomia: quiosques variados e restaurantes próximos ao Jardim Oceânico. Esportes: forte prática de futevôlei, vôlei, corrida, caminhada e ciclismo.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804105/BarradaTijuca-Posto3_e380ru.jpg"
@@ -156,14 +219,21 @@
     "nome": "Barra da Tijuca — Posto 4",
     "tipo": "beach",
     "centro": {
-      "lat": -23.015,
-      "lon": -43.32
+      "lat": -23.0118500,
+      "lon": -43.3292000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "150 metros",
-    "extensao": "2.2 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3242743, -23.0115781 ],
+      [ -43.3244049, -23.0129271 ],
+      [ -43.3341257, -23.0121219 ],
+      [ -43.3339951, -23.0107729 ],
+      [ -43.3242743, -23.0115781 ]
+    ],
     "informacoes": "Lotação: moderada durante a semana e alta nos fins de semana; trecho bem procurado. Mar: moderado a agitado; bom para banho com atenção à correnteza. Estacionamento: vagas escassas na orla; presença de flanelinhas; estacionamentos privados próximos aos condomínios. Gastronomia: quiosques populares e variedade de bares e restaurantes na região. Esportes: área forte de futevôlei, vôlei, corrida e musculação ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804106/BarradaTijuca-Posto4_olwymv.png"
@@ -173,14 +243,21 @@
     "nome": "Barra da Tijuca — Posto 5",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0165,
-      "lon": -43.325
+      "lat": -23.0109500,
+      "lon": -43.3392000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "140 metros",
-    "extensao": "2.0 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3342787, -23.0107231 ],
+      [ -43.3344005, -23.0119822 ],
+      [ -43.3441213, -23.0111769 ],
+      [ -43.3439995, -23.0099178 ],
+      [ -43.3342787, -23.0107231 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana, especialmente no verão. Mar: moderado; condições boas para banho, com ondas frequentes. Estacionamento: vagas limitadas na orla (flanelinhas frequentes); boas opções de estacionamentos privados nas proximidades. Gastronomia: quiosques bem distribuídos e restaurantes variados na avenida principal. Esportes: ciclovia, calçadão, futevôlei, vôlei, corrida e academias ao ar livre.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804107/BarradaTijuca-Posto5_nji2uv.jpg"
@@ -190,14 +267,21 @@
     "nome": "Barra da Tijuca — Posto 6",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0104,
-      "lon": -43.3442
+      "lat": -23.0100500,
+      "lon": -43.3492000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "largura": "125 metros",
-    "extensao": "2.0 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3442852, -23.0098906 ],
+      [ -43.3443940, -23.0110147 ],
+      [ -43.3541148, -23.0102094 ],
+      [ -43.3540060, -23.0090853 ],
+      [ -43.3442852, -23.0098906 ]
+    ],
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana; área tradicional e movimentada. Mar: moderado a agitado; ondas consistentes, atraindo surfistas. Estacionamento: difícil na orla (flanelinhas frequentes); estacionamentos privados nos condomínios e centros comerciais próximos. Gastronomia: forte concentração de quiosques e bares tradicionais da Barra. Esportes: surfe, futevôlei, vôlei, corrida, caminhada e ciclismo.",
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804107/BarradaTijuca-Posto6_luc4xu.jpg"
@@ -207,15 +291,22 @@
     "nome": "Barra da Tijuca — Posto 7",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0200000,
-      "lon": -43.3340000
+      "lat": -23.0091500,
+      "lon": -43.3592000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: leve a moderada em dias de semana e alta nos finais de semana, porém mais tranquilo que os postos centrais. Mar: moderado, podendo ficar agitado; atenção a correntezas. Estacionamento: vagas mais fáceis que nos postos anteriores, mas ainda com flanelinhas; algumas opções privadas. Gastronomia: quiosques no estilo praia da Barra e restaurantes próximos. Esportes: surf, corrida, caminhada, futevôlei e ciclismo.",
     "largura": "80 metros",
-    "extensao": "1.3 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3543048, -23.0091929 ],
+      [ -43.3543744, -23.0099124 ],
+      [ -43.3640952, -23.0091071 ],
+      [ -43.3640256, -23.0083876 ],
+      [ -43.3543048, -23.0091929 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804108/BarradaTijuca-Posto7_qivqpe.jpg"
     }
@@ -224,15 +315,22 @@
     "nome": "Barra da Tijuca — Posto 8",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0110000,
-      "lon": -43.3345000
+      "lat": -23.0082500,
+      "lon": -43.3692000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana; trecho mais amplo e menos concentrado. Mar: moderado a agitado; ondas fortes em dias de vento. Estacionamento: boa oferta de vagas na orla, com presença de flanelinhas; algumas opções privadas próximas. Gastronomia: quiosques espaçados e restaurantes ao longo da avenida. Esportes: surf, corrida, caminhada e ciclismo.",
     "largura": "90 metros",
-    "extensao": "1.5 km",
+    "extensao": "1.0 km",
+    "perimetro": [
+      [ -43.3643004, -23.0082479 ],
+      [ -43.3643788, -23.0090573 ],
+      [ -43.3740996, -23.0082521 ],
+      [ -43.3740212, -23.0074427 ],
+      [ -43.3643004, -23.0082479 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804109/BarradaTijuca-Posto8_gwnijy.jpg"
     }
@@ -242,14 +340,21 @@
     "tipo": "beach",
     "centro": {
       "lat": -22.9873,
-      "lon": -43.2051
+      "lon": -43.1932
     },
     "bairro": "Ipanema",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado; pode ficar agitado dependendo da maré e do vento. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: ótima estrutura — ciclovia, caminhada, corrida, futevôlei e áreas de treino ao ar livre.",
     "largura": "70 metros",
-    "extensao": "0.8 km",
+    "extensao": "0.6 km",
+    "perimetro": [
+      [ -43.190336, -22.986660 ],
+      [ -43.190253, -22.987284 ],
+      [ -43.196064, -22.987940 ],
+      [ -43.196147, -22.987316 ],
+      [ -43.190336, -22.986660 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804380/Ipanema-Posto7_u3q7n9.avif"
     }
@@ -258,15 +363,22 @@
     "nome": "Praia de Ipanema — Posto 8",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9873,
-      "lon": -43.2051
+      "lat": -22.9866,
+      "lon": -43.1995
     },
     "bairro": "Ipanema",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a forte; atenção em dias de ressaca. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas próximas. Gastronomia: boa oferta de quiosques e restaurantes, incluindo opções populares e turísticas. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e áreas para exercícios.",
     "largura": "75 metros",
-    "extensao": "0.9 km",
+    "extensao": "0.6 km",
+    "perimetro": [
+      [ -43.196627, -22.985983 ],
+      [ -43.196550, -22.986653 ],
+      [ -43.202373, -22.987217 ],
+      [ -43.202450, -22.986547 ],
+      [ -43.196627, -22.985983 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804381/Ipanema-Posto8_nrbjkz.webp"
     }
@@ -275,15 +387,22 @@
     "nome": "Praia de Ipanema — Posto 9",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9867,
-      "lon": -43.2041
+      "lat": -22.9869,
+      "lon": -43.2055
     },
     "bairro": "Ipanema",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a forte; pode ficar bem agitado em dias de vento e maré alta. Estacionamento: muito limitado na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei e áreas de exercícios ao ar livre.",
     "largura": "70 metros",
-    "extensao": "1.0 km",
+    "extensao": "0.6 km",
+    "perimetro": [
+      [ -43.202624, -22.986306 ],
+      [ -43.202553, -22.986931 ],
+      [ -43.208376, -22.987494 ],
+      [ -43.208447, -22.986869 ],
+      [ -43.202624, -22.986306 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804381/Ipanema-Posto9_phwcdm.webp"
     }
@@ -292,15 +411,22 @@
     "nome": "Praia de Ipanema — Posto 10",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9873,
-      "lon": -43.2051
+      "lat": -22.9876,
+      "lon": -43.213
     },
     "bairro": "Ipanema",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: calmo a moderado; águas mais serenas e estáveis. Estacionamento: vagas muito limitadas na orla (presença frequente de flanelinhas); alguns estacionamentos privados nas ruas adjacentes. Gastronomia: bom número de quiosques e restaurantes sofisticados nas redondezas. Esportes: estrutura ampla — ciclovia, corrida, caminhada, futevôlei e espaços para exercícios ao ar livre.",
     "largura": "65 metros",
-    "extensao": "1.1 km",
+    "extensao": "0.75 km",
+    "perimetro": [
+      [ -43.209394, -22.986958 ],
+      [ -43.209328, -22.987538 ],
+      [ -43.216606, -22.988242 ],
+      [ -43.216672, -22.987662 ],
+      [ -43.209394, -22.986958 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804382/Ipanema-Posto10_d9whaj.jpg"
     }
@@ -315,12 +441,15 @@
     "bairro": "Leme",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
-    "informacoes": "Lotação: leve durante a semana e alta nos finais de semana e feriados. Mar: geralmente calmo a moderado; bom para banho e esportes leves. Estacionamento: poucas vagas na orla, com presença de flanelinhas e privadas nas ruas internas. Gastronomia: boa oferta de quiosques e restaurantes na orla. Esportes: estrutura sólida — ciclovia, área para caminhada, vôlei, futevôlei e musculação ao ar livre.",
     "largura": "40 metros",
     "extensao": "1.0 km",
-    "imagem": {
-      "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804385/PraiadoLeme_ms3uch.jpg"
-    }
+    "perimetro": [
+      [ -43.168450, -22.961950 ],
+      [ -43.167850, -22.962250 ],
+      [ -43.168950, -22.964750 ],
+      [ -43.169550, -22.964450 ],
+      [ -43.168450, -22.961950]
+    ]
   },
   {
     "nome": "Praia da Urca",
@@ -360,15 +489,22 @@
     "nome": "Leblon — Posto 11",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9868,
-      "lon": -43.2187
+      "lat": -22.9880690,
+      "lon": -43.2196150
     },
     "bairro": "Leblon",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, geralmente bom para banho, com algumas áreas mais agitadas dependendo da maré. Estacionamento: poucas vagas na orla e ruas internas (presença frequente de flanelinhas) alguns estacionamentos privados nas ruas internas. Gastronomia: quiosques bem distribuídos e restaurantes próximos à orla. Esportes: estrutura completa — ciclovia, caminhada, corrida, futevôlei, vôlei e áreas de exercícios.",
     "largura": "60 metros",
-    "extensao": "1.2 km",
+    "extensao": "0.6 km",
+    "perimetro": [
+      [ -43.2167000, -22.9874000 ],
+      [ -43.2166300, -22.9879380 ],
+      [ -43.2225300, -22.9887380 ],
+      [ -43.2226000, -22.9882000 ],
+      [ -43.2167000, -22.9874000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804383/Leblon-Posto11_m3hgq0.jpg"
     }
@@ -377,15 +513,22 @@
     "nome": "Leblon — Posto 12",
     "tipo": "beach",
     "centro": {
-      "lat": -22.9868,
-      "lon": -43.2202
+      "lat": -22.9890135,
+      "lon": -43.2255100
     },
     "bairro": "Leblon",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado, com trechos mais agitados; costuma ser bom para banho, mas varia conforme a maré. Estacionamento: poucas vagas na orla, presença frequente de flanelinhas; opções de estacionamentos privados nas ruas internas. Gastronomia: boa oferta de quiosques e proximidade com restaurantes do Leblon. Esportes: ciclovia, caminhada, corrida, futevôlei, vôlei e áreas de exercícios ao ar livre.",
     "largura": "70 metros",
-    "extensao": "1.3 km",
+    "extensao": "0.6 km",
+    "perimetro": [
+      [ -43.2226000, -22.9882000 ],
+      [ -43.2225200, -22.9888270 ],
+      [ -43.2284200, -22.9898270 ],
+      [ -43.2285000, -22.9892000 ],
+      [ -43.2226000, -22.9882000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804383/Leblon-Posto12_zmpb5c.jpg"
     }
@@ -394,15 +537,22 @@
     "nome": "Praia da Reserva",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0173638,
-      "lon": -43.4111276
+      "lat": -23.0156500,
+      "lon": -43.4095000
     },
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados; mesmo cheia, mantém sensação de tranquilidade por ser ampla e pouco urbanizada. Mar: moderado a agitado; ondas constantes, muito procurada por surfistas; atenção às correntezas. Estacionamento: boa oferta de vagas ao longo da orla, mas com presença frequente de flanelinhas; sem muitas opções privadas. Gastronomia: quiosques bem distribuídos no estilo ecológico da região; poucos restaurantes fora da orla. Esportes: surfe, stand up paddle, corrida, caminhada; forte cultura de esportes ao ar livre pela área preservada.",
     "largura": "80 metros",
-    "extensao": "8.0 km",
+    "extensao": "6.5 km",
+    "perimetro": [
+      [ -43.3779500, -23.0086500 ],
+      [ -43.3781000, -23.0093600 ],
+      [ -43.4410500, -23.0226500 ],
+      [ -43.4409000, -23.0219400 ],
+      [ -43.3779500, -23.0086500 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804109/BarradaTijuca-Posto-Reserva_r6zpbx.webp"
     }
@@ -411,8 +561,8 @@
     "nome": "Praia de São Conrado",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0000,
-      "lon": -43.26111
+      "lat": -22.9998500,
+      "lon": -43.2611000
     },
     "bairro": "São Conrado",
     "cidade": "Rio de Janeiro",
@@ -420,6 +570,13 @@
     "informacoes": "Lotação: leve em dias de semana e moderada nos finais de semana e feriados. Mar: geralmente agitado, com ondas fortes e correnteza. Estacionamento: vagas públicas na orla, presença de flanelinhas em alguns pontos; algumas opções de estacionamento privado próximas ao metrô. Gastronomia: quiosques distribuídos pela orla e restaurantes próximos ao comércio do bairro. Esportes: destaque para o surfe, voo livre (pista de pouso da Pedra Bonita), corrida, caminhada e ciclovia.",
     "largura": "60 metros",
     "extensao": "1.6 km",
+    "perimetro": [
+      [ -43.2535000, -22.9985000 ],
+      [ -43.2534000, -22.9990300 ],
+      [ -43.2687000, -23.0012000 ],
+      [ -43.2688000, -23.0006700 ],
+      [ -43.2535000, -22.9985000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804389/SaoConrado_mr9can.webp"
     }
@@ -428,15 +585,22 @@
     "nome": "Praia do Recreio dos Bandeirantes",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0282383,
-      "lon": -43.4589567
+      "lat": -23.0257500,
+      "lon": -43.4550000
     },
     "bairro": "Recreio dos Bandeirantes",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a agitado; boas ondas, muito procurado por surfistas, mas com trechos adequados para banho. Estacionamento: vagas moderadas na orla, com presença comum de flanelinhas; algumas opções de estacionamentos privados nas ruas internas. Gastronomia: ótima oferta de quiosques modernos e restaurantes próximos à orla, especialmente no início do bairro. Esportes: surfe, bodyboard, corrida, caminhada, futevôlei, vôlei e ciclovia extensa.",
     "largura": "60 metros",
-    "extensao": "2.5 km",
+    "extensao": "2.4 km",
+    "perimetro": [
+      [ -43.4435000, -23.0226000 ],
+      [ -43.4436300, -23.0231300 ],
+      [ -43.4665000, -23.0289000 ],
+      [ -43.4663700, -23.0283700 ],
+      [ -43.4435000, -23.0226000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804388/Recreio_dabsfj.jpg"
     }
@@ -445,8 +609,8 @@
     "nome": "Praia da Macumba",
     "tipo": "beach",
     "centro": {
-      "lat": -23.03395,
-      "lon": -43.48751
+      "lat": -23.0339500,
+      "lon": -43.4875100
     },
     "bairro": "Recreio dos Bandeirantes",
     "cidade": "Rio de Janeiro",
@@ -454,6 +618,13 @@
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados. Mar: moderado a agitado; ondas constantes e longas, muito procuradas por surfistas e longboarders. Estacionamento: vagas razoáveis na orla, mas com presença frequente de flanelinhas; poucas opções privadas próximas. Gastronomia: boa oferta de quiosques tradicionais na orla; alguns restaurantes e bares nas ruas internas. Esportes: surfe (principal destaque), longboard, caminhada, corrida e futevôlei.",
     "largura": "55 metros",
     "extensao": "1.1 km",
+    "perimetro": [
+      [ -43.4823000, -23.0329000 ],
+      [ -43.4823900, -23.0333900 ],
+      [ -43.4927200, -23.0350000 ],
+      [ -43.4926300, -23.0345100 ],
+      [ -43.4823000, -23.0329000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804384/PraiadaMacumba_ch8rni.avif"
     }
@@ -462,15 +633,22 @@
     "nome": "Praia do Pontal",
     "tipo": "beach",
     "centro": {
-      "lat": -23.03022,
-      "lon": -43.47497
+      "lat": -23.0306500,
+      "lon": -43.4742000
     },
     "bairro": "Recreio dos Bandeirantes",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente na área próxima ao mirante. Mar: moderado a agitado; boas ondas para surfe e bodyboard; correntezas mais fortes em alguns trechos. Estacionamento: poucas vagas na orla e presença frequente de flanelinhas; opções muito limitadas de estacionamentos privados. Gastronomia: quiosques distribuídos ao longo da praia; restaurantes ficam mais concentrados nas ruas internas do Recreio. Esportes: surfe, bodyboard, caminhada, corrida e futevôlei; vista privilegiada do Pontal Tim Maia e do pôr do sol.",
     "largura": "50 metros",
-    "extensao": "1.5 km",
+    "extensao": "1.4 km",
+    "perimetro": [
+      [ -43.4675000, -23.0289000 ],
+      [ -43.4676100, -23.0293400 ],
+      [ -43.4809000, -23.0324000 ],
+      [ -43.4807900, -23.0319600 ],
+      [ -43.4675000, -23.0289000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804386/PraiaDoPontal_mze1ci.avif"
     }
@@ -479,8 +657,8 @@
     "nome": "Prainha",
     "tipo": "beach",
     "centro": {
-      "lat": -23.04117,
-      "lon": -43.50573
+      "lat": -23.0411700,
+      "lon": -43.5057300
     },
     "bairro": "Grumari",
     "cidade": "Rio de Janeiro",
@@ -488,6 +666,13 @@
     "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados (capacidade limitada e acesso controlado). Mar: agitado, com ondas fortes e constantes; referência para o surfe no Rio. Estacionamento: vagas muito limitadas no estacionamento oficial; presença de flanelinhas nos acostamentos próximos; sem opções privadas. Gastronomia: poucos quiosques e apenas um restaurante próximo; área mais preservada e com pouca estrutura comercial. Esportes: surfe como principal atividade; trilhas e caminhadas nas áreas de preservação.",
     "largura": "45 metros",
     "extensao": "0.7 km",
+    "perimetro": [
+      [ -43.5026000, -23.0398500 ],
+      [ -43.5028400, -23.0401800 ],
+      [ -43.5088600, -23.0424900 ],
+      [ -43.5086200, -23.0421600 ],
+      [ -43.5026000, -23.0398500 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804387/Prainha_vew05w.jpg"
     }
@@ -496,15 +681,22 @@
     "nome": "Praia de Grumari",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0501728,
-      "lon": -43.5254012
+      "lat": -23.0493000,
+      "lon": -43.5245000
     },
     "bairro": "Grumari",
     "cidade": "Rio de Janeiro",
     "estado": "Rio de Janeiro",
     "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana e feriados (principalmente na alta temporada). Mar: moderado a agitado, bom para surfe e bodyboard; alguns trechos adequados para banho. Estacionamento: vagas limitadas ao longo da estrada; presença frequente de flanelinhas; sem estacionamentos privados. Gastronomia: alguns quiosques tradicionais e poucos restaurantes na região; área majoritariamente natural e preservada. Esportes: surfe, bodyboard, caminhada, corrida e atividades ao ar livre em ambiente de preservação.",
     "largura": "60 metros",
-    "extensao": "2.8 km",
+    "extensao": "2.5 km",
+    "perimetro": [
+      [ -43.5132000, -23.0458000 ],
+      [ -43.5134800, -23.0462600 ],
+      [ -43.5358000, -23.0528000 ],
+      [ -43.5355200, -23.0523400 ],
+      [ -43.5132000, -23.0458000 ]
+    ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804379/Grumari_p77gzz.jpg"
     }
@@ -527,22 +719,29 @@
     }
   },
   {
-    "nome": "Casa teste - Chefe",
-    "tipo": "test",
-    "centro": {
-      "lat": -22.8460000,
-      "lon": -43.3110000
-    },
-    "bairro": "NanNanNanNan",
-    "cidade": "NanNanNanNanNan",
-    "estado": "NanNanNanNan",
-    "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia.",
-    "largura": "40 metros",
-    "extensao": "40 metros",
-    "imagem": {
-      "url": ""
-    }
+  "nome": "Casa teste - Chefe",
+  "tipo": "test",
+  "centro": {
+    "lat": -22.8424608,
+    "lon": -43.3031615
   },
+  "bairro": "NanNanNanNan",
+  "cidade": "Rio de Janeiro",
+  "estado": "Rio de Janeiro",
+  "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia",
+  "largura": "12 metros",
+  "extensao": "25 metros",
+  "perimetro": [
+    [ -43.3032200, -22.8423485 ],
+    [ -43.3031030, -22.8423485 ],
+    [ -43.3031030, -22.8425731 ],
+    [ -43.3032200, -22.8425731 ],
+    [ -43.3032200, -22.8423485 ]
+  ],
+  "imagem": {
+    "url": ""
+  }
+},
   {
     "nome": "Praia dos Ubás",
     "tipo": "beach",
