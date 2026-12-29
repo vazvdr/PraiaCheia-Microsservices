@@ -212,7 +212,7 @@ export class AtualizarLocalizacaoUseCase {
     private pontoDentroDoPoligono(
         longitude: number,
         latitude: number,
-        perimetro: [number, number][],
+        perimetro: number[][],
     ): boolean {
         let dentro = false;
 
