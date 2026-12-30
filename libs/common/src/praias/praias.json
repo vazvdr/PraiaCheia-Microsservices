@@ -585,7 +585,7 @@
     "nome": "Praia do Recreio dos Bandeirantes",
     "tipo": "beach",
     "centro": {
-      "lat": -23.0257500,
+      "lat": -23.0256500,
       "lon": -43.4550000
     },
     "bairro": "Recreio dos Bandeirantes",
@@ -595,14 +595,42 @@
     "largura": "60 metros",
     "extensao": "2.4 km",
     "perimetro": [
-      [ -43.4435000, -23.0226000 ],
-      [ -43.4436300, -23.0231300 ],
-      [ -43.4665000, -23.0289000 ],
-      [ -43.4663700, -23.0283700 ],
-      [ -43.4435000, -23.0226000 ]
+      [ -43.4435000, -23.0225500 ],
+      [ -43.4550000, -23.0253500 ],
+      [ -43.4663700, -23.0283500 ],
+      [ -43.4665200, -23.0289200 ],
+      [ -43.4550000, -23.0259200 ],
+      [ -43.4436500, -23.0231200 ],
+      [ -43.4435000, -23.0225500 ]
     ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804388/Recreio_dabsfj.jpg"
+    }
+  },
+  {
+    "nome": "Praia do Pontal",
+    "tipo": "beach",
+    "centro": {
+      "lat": -23.0304500,
+      "lon": -43.4742000
+    },
+    "bairro": "Recreio dos Bandeirantes",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente na área próxima ao mirante. Mar: moderado a agitado; boas ondas para surfe e bodyboard; correntezas mais fortes em alguns trechos. Estacionamento: poucas vagas na orla e presença frequente de flanelinhas; opções muito limitadas de estacionamentos privados. Gastronomia: quiosques distribuídos ao longo da praia; restaurantes ficam mais concentrados nas ruas internas do Recreio. Esportes: surfe, bodyboard, caminhada, corrida e futevôlei; vista privilegiada do Pontal Tim Maia e do pôr do sol.",
+    "largura": "50 metros",
+    "extensao": "1.4 km",
+    "perimetro": [
+      [ -43.4675000, -23.0288500 ],
+      [ -43.4742000, -23.0301800 ],
+      [ -43.4807900, -23.0319200 ],
+      [ -43.4809200, -23.0324200 ],
+      [ -43.4742000, -23.0306800 ],
+      [ -43.4676300, -23.0293500 ],
+      [ -43.4675000, -23.0288500 ]
+    ],
+    "imagem": {
+      "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804386/PraiaDoPontal_mze1ci.avif"
     }
   },
   {
@@ -619,88 +647,72 @@
     "largura": "55 metros",
     "extensao": "1.1 km",
     "perimetro": [
-      [ -43.4823000, -23.0329000 ],
-      [ -43.4823900, -23.0333900 ],
-      [ -43.4927200, -23.0350000 ],
-      [ -43.4926300, -23.0345100 ],
-      [ -43.4823000, -23.0329000 ]
+      [ -43.4823000, -23.0328800 ],
+      [ -43.4875100, -23.0336800 ],
+      [ -43.4926300, -23.0344800 ],
+      [ -43.4927400, -23.0350200 ],
+      [ -43.4875100, -23.0342200 ],
+      [ -43.4824100, -23.0334200 ],
+      [ -43.4823000, -23.0328800 ]
     ],
     "imagem": {
       "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804384/PraiadaMacumba_ch8rni.avif"
     }
   },
   {
-    "nome": "Praia do Pontal",
-    "tipo": "beach",
-    "centro": {
-      "lat": -23.0306500,
-      "lon": -43.4742000
-    },
-    "bairro": "Recreio dos Bandeirantes",
-    "cidade": "Rio de Janeiro",
-    "estado": "Rio de Janeiro",
-    "informacoes": "Lotação: moderada em dias de semana e alta nos finais de semana e feriados, especialmente na área próxima ao mirante. Mar: moderado a agitado; boas ondas para surfe e bodyboard; correntezas mais fortes em alguns trechos. Estacionamento: poucas vagas na orla e presença frequente de flanelinhas; opções muito limitadas de estacionamentos privados. Gastronomia: quiosques distribuídos ao longo da praia; restaurantes ficam mais concentrados nas ruas internas do Recreio. Esportes: surfe, bodyboard, caminhada, corrida e futevôlei; vista privilegiada do Pontal Tim Maia e do pôr do sol.",
-    "largura": "50 metros",
-    "extensao": "1.4 km",
-    "perimetro": [
-      [ -43.4675000, -23.0289000 ],
-      [ -43.4676100, -23.0293400 ],
-      [ -43.4809000, -23.0324000 ],
-      [ -43.4807900, -23.0319600 ],
-      [ -43.4675000, -23.0289000 ]
-    ],
-    "imagem": {
-      "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804386/PraiaDoPontal_mze1ci.avif"
-    }
+  "nome": "Prainha",
+  "tipo": "beach",
+  "centro": {
+    "lat": -23.0411000,
+    "lon": -43.5057300
   },
+  "bairro": "Grumari",
+  "cidade": "Rio de Janeiro",
+  "estado": "Rio de Janeiro",
+  "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados (capacidade limitada e acesso controlado). Mar: agitado, com ondas fortes e constantes; referência para o surfe no Rio. Estacionamento: vagas muito limitadas no estacionamento oficial; presença de flanelinhas nos acostamentos próximos; sem opções privadas. Gastronomia: poucos quiosques e apenas um restaurante próximo; área mais preservada e com pouca estrutura comercial. Esportes: surfe como principal atividade; trilhas e caminhadas nas áreas de preservação.",
+  "largura": "45 metros",
+  "extensao": "0.7 km",
+  "perimetro": [
+    [ -43.5026000, -23.0397800 ],
+    [ -43.5057300, -23.0408500 ],
+    [ -43.5088600, -23.0423800 ],
+    [ -43.5086000, -23.0427800 ],
+    [ -43.5056500, -23.0413200 ],
+    [ -43.5028400, -23.0402200 ],
+    [ -43.5026000, -23.0397800 ]
+  ],
+  "imagem": {
+    "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804387/Prainha_vew05w.jpg"
+  }
+},
   {
-    "nome": "Prainha",
-    "tipo": "beach",
-    "centro": {
-      "lat": -23.0411700,
-      "lon": -43.5057300
-    },
-    "bairro": "Grumari",
-    "cidade": "Rio de Janeiro",
-    "estado": "Rio de Janeiro",
-    "informacoes": "Lotação: leve em dias de semana e alta nos finais de semana e feriados (capacidade limitada e acesso controlado). Mar: agitado, com ondas fortes e constantes; referência para o surfe no Rio. Estacionamento: vagas muito limitadas no estacionamento oficial; presença de flanelinhas nos acostamentos próximos; sem opções privadas. Gastronomia: poucos quiosques e apenas um restaurante próximo; área mais preservada e com pouca estrutura comercial. Esportes: surfe como principal atividade; trilhas e caminhadas nas áreas de preservação.",
-    "largura": "45 metros",
-    "extensao": "0.7 km",
-    "perimetro": [
-      [ -43.5026000, -23.0398500 ],
-      [ -43.5028400, -23.0401800 ],
-      [ -43.5088600, -23.0424900 ],
-      [ -43.5086200, -23.0421600 ],
-      [ -43.5026000, -23.0398500 ]
-    ],
-    "imagem": {
-      "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804387/Prainha_vew05w.jpg"
-    }
+  "nome": "Praia de Grumari",
+  "tipo": "beach",
+  "centro": {
+    "lat": -23.0475500,
+    "lon": -43.5262000
   },
-  {
-    "nome": "Praia de Grumari",
-    "tipo": "beach",
-    "centro": {
-      "lat": -23.0493000,
-      "lon": -43.5245000
-    },
-    "bairro": "Grumari",
-    "cidade": "Rio de Janeiro",
-    "estado": "Rio de Janeiro",
-    "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana e feriados (principalmente na alta temporada). Mar: moderado a agitado, bom para surfe e bodyboard; alguns trechos adequados para banho. Estacionamento: vagas limitadas ao longo da estrada; presença frequente de flanelinhas; sem estacionamentos privados. Gastronomia: alguns quiosques tradicionais e poucos restaurantes na região; área majoritariamente natural e preservada. Esportes: surfe, bodyboard, caminhada, corrida e atividades ao ar livre em ambiente de preservação.",
-    "largura": "60 metros",
-    "extensao": "2.5 km",
-    "perimetro": [
-      [ -43.5132000, -23.0458000 ],
-      [ -43.5134800, -23.0462600 ],
-      [ -43.5358000, -23.0528000 ],
-      [ -43.5355200, -23.0523400 ],
-      [ -43.5132000, -23.0458000 ]
-    ],
-    "imagem": {
-      "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804379/Grumari_p77gzz.jpg"
-    }
-  },
+  "bairro": "Grumari",
+  "cidade": "Rio de Janeiro",
+  "estado": "Rio de Janeiro",
+  "informacoes": "Lotação: leve em dias de semana e moderada a alta nos finais de semana e feriados (principalmente na alta temporada). Mar: moderado a agitado, bom para surfe e bodyboard; alguns trechos adequados para banho. Estacionamento: vagas limitadas ao longo da estrada; presença frequente de flanelinhas; sem estacionamentos privados. Gastronomia: alguns quiosques tradicionais e poucos restaurantes na região; área majoritariamente natural e preservada. Esportes: surfe, bodyboard, caminhada, corrida e atividades ao ar livre em ambiente de preservação.",
+  "largura": "60 metros",
+  "extensao": "2.5 km",
+  "perimetro": [
+    [ -43.5174000, -23.0466000 ],
+    [ -43.5225000, -23.0467500 ],
+    [ -43.5285000, -23.0477500 ],
+    [ -43.5345000, -23.0505000 ],
+    [ -43.5341500, -23.0510500 ],
+    [ -43.5282000, -23.0483500 ],
+    [ -43.5224000, -23.0473500 ],
+    [ -43.5172500, -23.0471500 ],
+    [ -43.5174000, -23.0466000 ]
+  ],
+  "imagem": {
+    "url": "https://res.cloudinary.com/dzik0isrz/image/upload/v1788804379/Grumari_p77gzz.jpg"
+  }
+},
   {
     "nome": "Casa teste",
     "tipo": "test",
@@ -722,26 +734,26 @@
   "nome": "Casa teste - Chefe",
   "tipo": "test",
   "centro": {
-    "lat": -22.8424608,
-    "lon": -43.3031615
+    "lat": -22.8420108,
+    "lon": -43.3035057
   },
-  "bairro": "NanNanNanNan",
+  "bairro": "Vila da Penha",
   "cidade": "Rio de Janeiro",
   "estado": "Rio de Janeiro",
   "informacoes": "Local de teste para validar o monitoramento de localização do Praia Cheia",
-  "largura": "12 metros",
-  "extensao": "25 metros",
+  "largura": "100 metros",
+  "extensao": "150 metros",
   "perimetro": [
-    [ -43.3032200, -22.8423485 ],
-    [ -43.3031030, -22.8423485 ],
-    [ -43.3031030, -22.8425731 ],
-    [ -43.3032200, -22.8425731 ],
-    [ -43.3032200, -22.8423485 ]
+    [ -43.3040000, -22.8413183 ],
+    [ -43.3030115, -22.8413183 ],
+    [ -43.3030115, -22.8427033 ],
+    [ -43.3040000, -22.8427033 ],
+    [ -43.3040000, -22.8413183 ]
   ],
   "imagem": {
     "url": ""
   }
-},
+  },
   {
     "nome": "Praia dos Ubás",
     "tipo": "beach",
